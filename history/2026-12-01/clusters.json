@@ -1,0 +1,3616 @@
+[
+  {
+    "label": "Pedro Sánchez resigns as socialist leader after legislative elections",
+    "terms": [
+      "Sánchez",
+      "resigns",
+      "President",
+      "Party leader",
+      "PSOE",
+      "defeat",
+      "Socialists"
+    ],
+    "size": 13,
+    "avg_similarity": 0.787,
+    "min_representative_similarity": 0.698,
+    "articles": [
+      {
+        "title": "En Espagne, Pedro Sanchez, l’éternel combattant, se retire de la vie politique",
+        "source": "Le Monde",
+        "country": "FR",
+        "link": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-pedro-sanchez-l-eternel-combattant-se-retire-de-la-vie-politique_6816670_3210.html",
+        "fetched_at": "2026-12-01T05:20:01.738154+00:00"
+      },
+      {
+        "title": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Sánchez dimite como secretario general del PSOE tras la derrota electoral",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+        "source": "The Guardian",
+        "country": "UK",
+        "link": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+        "fetched_at": "2026-12-01T05:20:10.034187+00:00"
+      },
+      {
+        "title": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Spagna: Sanchez lascia la guida del Psoe e il Parlamento, Pp e Vox scaldano i motori",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/la-spagna-vira-a-destra-sanchez-si-dimette-da-segretario-del-psoe-e-da-deputato-saro_e41c1862-04f9-41a9-b40b-943413160914.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "Spaanse premier Sánchez stapt op als partijleider PSOE na verkiezingsnederlaag",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/buitenland/spaanse-premier-sanchez-stapt-op-als-partijleider-psoe-na-verkiezingsnederlaag~b1466601/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "Espagne: Pedro Sanchez démissionne de la tête du Parti socialiste après sa défaite aux législatives",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/international/europe/2026/11/30/espagne-pedro-sanchez-demissionne-de-la-tete-du-parti-socialiste-apres-sa-defaite-aux-legislatives-VYRUONRPCZA47OHSHMQKIFDUTE/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      },
+      {
+        "title": "Sánchez tritt nach Wahlniederlage als Parteichef der spanischen Sozialisten zurück",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351780/sanchez-tritt-nach-wahlniederlage-als-parteichef-der-spanischen-sozialisten-zurueck?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      },
+      {
+        "title": "Pedro Sánchez avgår som partiledare efter valförlusten",
+        "source": "Dagens Nyheter",
+        "country": "SE",
+        "link": "https://www.dn.se/varlden/pedro-sanchez-avgar-som-partiledare-efter-valforlusten/",
+        "fetched_at": "2026-12-01T05:20:30.747667+00:00"
+      },
+      {
+        "title": "Espanja | Vaali­tappion kärsinyt pää­ministeri Pedro Sánchez jättää parlamentin",
+        "source": "Helsingin Sanomat",
+        "country": "FI",
+        "link": "https://www.hs.fi/maailma/art-2000012445224.html",
+        "fetched_at": "2026-12-01T05:20:31.579044+00:00"
+      },
+      {
+        "title": "A választási vereség után Pedro Sánchez lemondott pártelnökségéről",
+        "source": "Telex.hu",
+        "country": "HU",
+        "link": "https://telex.hu/kulfold/2026/11/30/pedro-sanchez-spanyolorszag-valasztas-vereseg-lemondas-partelnokseg",
+        "fetched_at": "2026-12-01T05:20:34.925734+00:00"
+      },
+      {
+        "title": "Pedro Sánchez går av som partileder for Spanias sosialdemokrater",
+        "source": "Aftenposten",
+        "country": "NO",
+        "link": "https://www.aftenposten.no/verden/i/9BOKwW/pedro-sanchez-gaar-av-som-partileder-for-spanias-sosialdemokrater?utm_medium=rss",
+        "fetched_at": "2026-12-01T05:20:37.298993+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "de Volkskrant": 1,
+      "Tagesschau": 1,
+      "Dagens Nyheter": 1
+    },
+    "source_terms": [
+      "Sánchez",
+      "tritt",
+      "Vaali",
+      "Parteichef",
+      "PSOE",
+      "defeat",
+      "Socialist"
+    ],
+    "label_source": "llm",
+    "label_review": {
+      "status": "accepted",
+      "reason": "accepted_after_truncation"
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 10,
+    "avg_similarity": 0.715,
+    "min_representative_similarity": 0.58,
+    "articles": [
+      {
+        "title": "El conservador Ulf Kristersson, reelegido como primer ministro de Suecia",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/internacional/20261130/11697133/conservador-ulf-kristersson-reelegido-primer-ministro-suecia.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
+        "source": "The Guardian",
+        "country": "UK",
+        "link": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support",
+        "fetched_at": "2026-12-01T05:20:10.034187+00:00"
+      },
+      {
+        "title": "Schweden: Kristersson wird wieder Ministerpräsident",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Zweden stemde tegen verdere verrechtsing, maar krijgt die toch",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/buitenland/zweden-stemde-tegen-verdere-verrechtsing-maar-krijgt-die-toch~b1007ab3/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "De meeste Zweden stemden tegen voortzetting van een rechtse regering – die komt er nu toch",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/30/de-meeste-zweden-stemden-tegen-voortzetting-van-een-rechtse-regering-die-komt-er-nu-toch-a4942622",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      },
+      {
+        "title": "Contre toute attente, Ulf Kristersson reste Premier ministre de la Suède",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/international/2026/11/30/contre-toute-attente-ulf-kristersson-reste-premier-ministre-de-la-suede-6CVRJSNE2BDW7GA33BLNDUBNLE/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      },
+      {
+        "title": "Beslutet som begravde Sveriges motståndsrörelse",
+        "source": "Dagens Nyheter",
+        "country": "SE",
+        "link": "https://www.dn.se/sverige/beslutet-som-begravde-sveriges-motstandsrorelse/",
+        "fetched_at": "2026-12-01T05:20:30.747667+00:00"
+      },
+      {
+        "title": "Ruotsi sai hallituksen keskustan kuperkeikalla",
+        "source": "Helsingin Sanomat",
+        "country": "FI",
+        "link": "https://www.hs.fi/paakirjoitukset/art-2000012442766.html",
+        "fetched_at": "2026-12-01T05:20:31.579044+00:00"
+      },
+      {
+        "title": "Megint Ulf Kristerssont választották miniszterelnöknek Svédországban",
+        "source": "Telex.hu",
+        "country": "HU",
+        "link": "https://telex.hu/kulfold/2026/11/30/maradt",
+        "fetched_at": "2026-12-01T05:20:34.925734+00:00"
+      },
+      {
+        "title": "Avstemning i Sverige: Ulf Kristersson blir statsminister igjen",
+        "source": "Aftenposten",
+        "country": "NO",
+        "link": "https://www.aftenposten.no/verden/i/z0grdq/sverige-faar-ny-regjering-ulf-kristersson-blir-statsminister-igjen?utm_medium=rss",
+        "fetched_at": "2026-12-01T05:20:37.298993+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Dagens Nyheter": 3,
+      "Aftenposten": 2,
+      "Helsingin Sanomat": 1
+    }
+  },
+  {
+    "label": "Former French President Nicolas Sarkozy Sentenced Again",
+    "terms": [
+      "Nicolas",
+      "Sarkozy",
+      "convicted",
+      "five",
+      "prison",
+      "court",
+      "France Appeals"
+    ],
+    "size": 9,
+    "avg_similarity": 0.841,
+    "min_representative_similarity": 0.708,
+    "articles": [
+      {
+        "title": "En direct: Nicolas Sarkozy condamné à cinq ans de prison pour association de malfaiteurs",
+        "source": "Mediapart",
+        "country": "FR",
+        "link": "https://www.mediapart.fr/journal/france/301126/en-direct-nicolas-sarkozy-condamne-cinq-ans-de-prison-pour-association-de-malfaiteurs",
+        "fetched_at": "2026-12-01T05:20:03.550987+00:00"
+      },
+      {
+        "title": "Nicolas Sarkozy, condenado a cinco años de cárcel por asociación ilícita para obtener financiación del régimen libio de Gadafi",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "El tribunal de apelación vuelve a condenar a Sarkozy a cinco años de cárcel",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/internacional/20261130/11697209/tribunal-apelacion-vuelve-condenar-sarkozy-cinco-anos-carcel.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+        "source": "Deutsche Welle",
+        "country": "DE",
+        "link": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-world-4025-rdf",
+        "fetched_at": "2026-12-01T05:20:12.426329+00:00"
+      },
+      {
+        "title": "Oud-president Nicolas Sarkozy veroordeeld tot vijf jaar onvoorwaardelijke gevangenisstraf wegens ‘criminele samenwerking’",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/30/oud-president-nicolas-sarkozy-veroordeeld-tot-vijf-jaar-onvoorwaardelijke-gevangenisstraf-wegens-criminele-samenwerking-a4942586",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      },
+      {
+        "title": "Nicolas Sarkozy condamné à 5 ans de prison pour association de malfaiteurs : son avocat annonce un pourvoi en cassation",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/international/europe/2026/11/30/nicolas-sarkozy-reconnu-coupable-dassociation-de-malfaiteurs-4AKNS63CTNG5TM3X2D45IWFSHI/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      },
+      {
+        "title": "Pět let vězení pro Sarkozyho, rozhodl francouzský odvolací soud",
+        "source": "iDNES.cz",
+        "country": "CZ",
+        "link": "https://www.idnes.cz/zpravy/zahranicni/parizsky-odvolaci-soud-poslal-byvaleho-prezidenta-sarkozyho-na-pet-let-do-vezeni.A261130_152004_zahranicni_pluh#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "fetched_at": "2026-12-01T05:20:34.221400+00:00"
+      },
+      {
+        "title": "Nicolas Sarkozyt öt év börtönbüntetésre ítélte a párizsi fellebbviteli bíróság",
+        "source": "Telex.hu",
+        "country": "HU",
+        "link": "https://telex.hu/kulfold/2026/11/30/nicolas-sarkozyt-ot-ev-bortonbuntetesre-itelte-a-parizsi-fellebbviteli-birosag",
+        "fetched_at": "2026-12-01T05:20:34.925734+00:00"
+      },
+      {
+        "title": "Frankrikes tidligere president Nicolas Sarkozy dømt til fem års fengsel - anker dommen",
+        "source": "Aftenposten",
+        "country": "NO",
+        "link": "https://www.aftenposten.no/verden/i/z0gExO/frankrikes-tidligere-president-nicolas-sarkozy-doemt-til-fem-aars-fengsel-anker-dommen?utm_medium=rss",
+        "fetched_at": "2026-12-01T05:20:37.298993+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "La Libre Belgique": 1
+    },
+    "source_terms": [
+      "Nicolas",
+      "Sarkozy",
+      "condamné",
+      "cinco",
+      "prison",
+      "soud",
+      "France Appeals"
+    ],
+    "label_source": "llm",
+    "label_review": {
+      "status": "accepted",
+      "reason": "accepted_after_truncation"
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 7,
+    "avg_similarity": 0.687,
+    "min_representative_similarity": 0.602,
+    "articles": [
+      {
+        "title": "Associations de lutte contre le sida : \"On se sent ignorés et démunis de moyens\"",
+        "source": "France 24",
+        "country": "FR",
+        "link": "https://www.france24.com/fr/france/20261130-associations-lutte-contre-sida-on-se-sent-ignor%C3%A9s-d%C3%A9munis-moyens-vih",
+        "fetched_at": "2026-12-01T05:20:03.007566+00:00"
+      },
+      {
+        "title": "El acceso desigual a la pastilla preventiva del VIH lastra la lucha contra el sida: “Se están produciendo infecciones evitables”",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/salud-y-bienestar/2026-12-01/el-acceso-desigual-a-la-pastilla-preventiva-del-vih-lastra-la-lucha-contra-el-sida-se-estan-produciendo-infecciones-evitables.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "‘I lost my family when I contracted HIV’: why virus is still taboo in Iraq",
+        "source": "The Telegraph",
+        "country": "UK",
+        "link": "https://www.telegraph.co.uk/global-health/science-and-disease/why-hiv-is-still-taboo-in-iraq/",
+        "fetched_at": "2026-12-01T05:20:10.850781+00:00"
+      },
+      {
+        "title": "Robert Koch-Institut: Neuinfektionen mit HIV in Deutschland steigen leicht",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/gesellschaft/gesundheit/hiv-neuinfektionen-in-deutschland-rki-schaetzt-2-400-faelle-fuer-2025-201732017.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "In Italia 6 diagnosi Hiv su 10 in ritardo e 150mila con virus, la giornata mondiale",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "Aantal hiv-diagnoses in Europa daalt, maar regionale verschillen zijn groot",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/wetenschap/aantal-hiv-diagnoses-in-europa-daalt-maar-regionale-verschillen-zijn-groot~b4b05b6a/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "Le nombre de diagnostics du VIH posés en Europe en forte baisse en 10 ans, selon l'ECDC",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/planete/sante/2026/11/30/le-nombre-de-diagnostics-du-vih-poses-en-europe-en-forte-baisse-en-10-ans-selon-lecdc-W7GA6BKCBNDIZONV2IMX3GKSDM/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "El País": 2
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 7,
+    "avg_similarity": 0.694,
+    "min_representative_similarity": 0.52,
+    "articles": [
+      {
+        "title": "Affaire Nvidia : les questions qui attendent Jensen Huang au Congrès",
+        "source": "Le Figaro",
+        "country": "FR",
+        "link": "https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-les-questions-qui-attendent-jensen-huang-au-congres-20261201",
+        "fetched_at": "2026-12-01T05:20:02.405210+00:00"
+      },
+      {
+        "title": "Nvidia, Bourse et Trump : derrière le retour fracassant de Jensen Huang, les zones d’ombre qui demeurent",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/monde/20261123.OBS120396/nvidia-bourse-trump-derriere-le-retour-fracassant-de-jensen-huang-les-zones-d-ombre-qui-demeurent.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+        "source": "BBC World",
+        "country": "UK",
+        "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "fetched_at": "2026-12-01T05:20:09.435237+00:00"
+      },
+      {
+        "title": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Huang alla prova del Congresso, faro sugli affari di Trump",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/huang-alla-prova-del-congresso-faro-sugli-affari-di-trump_54a7b017-f93c-457c-bb89-692861cfe606.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "„Chcą zatuszować skandal”. Trump bronił Huanga, teraz komisja nie chce go przesłuchać",
+        "source": "Rzeczpospolita",
+        "country": "PL",
+        "link": "https://www.rp.pl/polityka/art45567621-chca-zatuszowac-skandal-trump-bronil-huanga-teraz-komisja-nie-chce-go-przesluchac",
+        "fetched_at": "2026-12-01T05:20:26.108822+00:00"
+      },
+      {
+        "title": "Nvidia-CEO Jensen Huang erwartet diese Woche eine ruppige Befragung im amerikanischen Kongress",
+        "source": "Neue Zürcher Zeitung",
+        "country": "CH",
+        "link": "https://www.nzz.ch/international/nvidia-ceo-huang-erwartet-eine-ruppige-befragung-im-amerikanischen-kongress-ld.10078874",
+        "fetched_at": "2026-12-01T05:20:37.942661+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Le Figaro": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 7,
+    "avg_similarity": 0.678,
+    "min_representative_similarity": 0.632,
+    "articles": [
+      {
+        "title": "Etats-Unis : l’exécution par peloton militaire de Nidal Hasan suspendue par un juge fédéral",
+        "source": "Le Monde",
+        "country": "FR",
+        "link": "https://www.lemonde.fr/international/article/2026/12/01/etats-unis-l-execution-par-peloton-militaire-de-nidal-hasan-suspendue-par-un-juge-federal_6816781_3210.html",
+        "fetched_at": "2026-12-01T05:20:01.738154+00:00"
+      },
+      {
+        "title": "Fusillade de Fort Hood en 2009 : la justice américaine suspend l'exécution du tireur",
+        "source": "France 24",
+        "country": "FR",
+        "link": "https://www.france24.com/fr/am%C3%A9riques/20261130-fusillade-fort-hood-2009-justice-americaine-suspend-execution-tireur-nidal-hasan",
+        "fetched_at": "2026-12-01T05:20:03.007566+00:00"
+      },
+      {
+        "title": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Attentäter von 2009: Gericht stoppt vorerst Militärhinrichtung in Texas",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/gesellschaft/kansas-gericht-setzt-erschiessung-von-attentaeter-nidal-hasan-vorerst-aus-accg-201732341.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Militaire executie van Amerikaanse psychiater die 13 collega’s vermoordde uitgesteld na ingreep rechter",
+        "source": "De Telegraaf",
+        "country": "NL",
+        "link": "https://www.telegraaf.nl/buitenland/militaire-executie-van-amerikaanse-psychiater-die-13-collegas-vermoordde-uitgesteld-na-ingreep-rechter/165349961.html",
+        "fetched_at": "2026-12-01T05:20:22.106618+00:00"
+      },
+      {
+        "title": "US-Gericht stoppt vorerst Militärhinrichtung von Attentäter in Texas",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351887/gericht-stoppt-vorerst-milit228rhinrichtung-in-texas?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      },
+      {
+        "title": "Yhdysvallat | Armeijan entisen psykiatrin teloitusta ampumalla lykättiin",
+        "source": "Helsingin Sanomat",
+        "country": "FI",
+        "link": "https://www.hs.fi/maailma/art-2000012448283.html",
+        "fetched_at": "2026-12-01T05:20:31.579044+00:00"
+      }
+    ]
+  },
+  {
+    "label": "Kim Jong-un visits China for state visit",
+    "terms": [
+      "Kim",
+      "China",
+      "Xi",
+      "state visit",
+      "Jinping",
+      "Jong-un",
+      "travels"
+    ],
+    "size": 7,
+    "avg_similarity": 0.728,
+    "min_representative_similarity": 0.665,
+    "articles": [
+      {
+        "title": "North Korea's Kim Jong Un heads to China for state visit",
+        "source": "BBC World",
+        "country": "UK",
+        "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "fetched_at": "2026-12-01T05:20:09.435237+00:00"
+      },
+      {
+        "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+        "source": "The Guardian",
+        "country": "UK",
+        "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+        "fetched_at": "2026-12-01T05:20:10.034187+00:00"
+      },
+      {
+        "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+        "source": "Deutsche Welle",
+        "country": "DE",
+        "link": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf",
+        "fetched_at": "2026-12-01T05:20:12.426329+00:00"
+      },
+      {
+        "title": "Nordkoreas Machthaber Kim vor Besuch in China",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Kim Jong-un gaat op staatsbezoek bij Xi Jinping en voedt geruchten over ontmoeting met Trump",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/30/kim-jong-un-gaat-op-staatsbezoek-bij-xi-jinping-en-voedt-geruchten-over-ontmoeting-met-trump-a4942632",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      },
+      {
+        "title": "Kim si Čínou otevírá cestu k Trumpovi. V zádech má miliardy z války i krádeží",
+        "source": "iDNES.cz",
+        "country": "CZ",
+        "link": "https://www.idnes.cz/zpravy/zahranicni/kldr-kim-cong-un-trump-jaderne-zbrane-rusko.A261130_110437_zahranicni_rtn#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "fetched_at": "2026-12-01T05:20:34.221400+00:00"
+      },
+      {
+        "title": "Kim Jong-un asus erarongiga Hiina poole teele",
+        "source": "Postimees",
+        "country": "EE",
+        "link": "https://pmo.ee/8593015",
+        "fetched_at": "2026-12-01T05:20:36.422168+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "BBC World": 1
+    },
+    "source_terms": [
+      "Kim",
+      "China",
+      "Xi",
+      "state visit",
+      "Jinping",
+      "Jong-un",
+      "gaat"
+    ],
+    "label_source": "llm",
+    "label_review": {
+      "status": "accepted",
+      "reason": "accepted"
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 10,
+    "avg_similarity": 0.732,
+    "min_representative_similarity": 0.627,
+    "articles": [
+      {
+        "title": "Procès en appel du financement libyen de la campagne de Nicolas Sarkozy : « une extrême gravité des faits, uniques dans l’histoire de la Vᵉ République »",
+        "source": "Le Monde",
+        "country": "FR",
+        "link": "https://www.lemonde.fr/societe/article/2026/12/01/proces-en-appel-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-une-extreme-gravite-des-faits-uniques-dans-l-histoire-de-la-v-republique_6816984_3224.html",
+        "fetched_at": "2026-12-01T05:20:01.738154+00:00"
+      },
+      {
+        "title": "Opération «Sauver Sarko» : en 2027, l’autre périlleux procès qui attend l’ancien président de la République dans l’affaire libyenne",
+        "source": "Le Figaro",
+        "country": "FR",
+        "link": "https://www.lefigaro.fr/actualite-france/operation-sauver-sarko-en-2027-l-autre-perilleux-proces-qui-attend-l-ancien-president-de-la-republique-dans-l-affaire-libyenne-20261130",
+        "fetched_at": "2026-12-01T05:20:02.405210+00:00"
+      },
+      {
+        "title": "Financement libyen : Sarkozy condamné en appel à cinq de prison ferme, pas de mandat de dépôt",
+        "source": "France 24",
+        "country": "FR",
+        "link": "https://www.france24.com/fr/vid%C3%A9o/20261130-financement-libyen-sarkozy-condamn%C3%A9-en-appel-%C3%A0-cinq-de-prison-ferme-pas-de-mandat-de-d%C3%A9p%C3%B4t",
+        "fetched_at": "2026-12-01T05:20:03.007566+00:00"
+      },
+      {
+        "title": "«Nicolas Sarkozy a conclu un pacte corruptif avec le régime libyen»: la cour d’appel confirme la condamnation de l’ex-président de la République",
+        "source": "Mediapart",
+        "country": "FR",
+        "link": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-conclu-un-pacte-corruptif-avec-le-regime-libyen-la-cour-d-appel-confirme-la-condamnation-d",
+        "fetched_at": "2026-12-01T05:20:03.550987+00:00"
+      },
+      {
+        "title": "Financement libyen : Sarkozy condamné à cinq ans ferme en appel",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/justice/20261130.OBS121465/nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-en-appel-dans-l-affaire-du-financement-libyen.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Frankreichs Ex-Präsident: Schuldspruch für Sarkozy – doch ins Gefängnis muss er vorerst nicht",
+        "source": "Süddeutsche Zeitung",
+        "country": "DE",
+        "link": "https://www.sueddeutsche.de/politik/nicolas-sarkozy-frankreich-korruption-gaddafi-libyen-li.3588287",
+        "fetched_at": "2026-12-01T05:20:15.623129+00:00"
+      },
+      {
+        "title": "Urteil gegen Sarkozy: Sittenverfall in Frankreich",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/politik/ausland/sarkozy-hat-vertrauen-verspielt-201730926.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Confermati 5 anni a Sarkozy per i fondi libici, ma per ora niente carcere",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/giudici-confermano-in-appello-lassociazione-per-delinquere-a-sarkozy_9207d6a5-951e-4063-9dde-bd451bcfba24.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "Financement libyen : avec la décision d'appel, Sarkozy joue sa liberté et risque sept ans de prison",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/international/europe/2026/11/30/financement-libyen-avec-la-decision-dappel-sarkozy-joue-sa-liberte-et-risque-sept-ans-de-prison-OZSW2NZDQZHSJH4YOW55YFH2EM/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Le Figaro": 2,
+      "Mediapart": 1,
+      "L'Obs": 2,
+      "France 24": 1,
+      "La Libre Belgique": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 7,
+    "avg_similarity": 0.664,
+    "min_representative_similarity": 0.586,
+    "articles": [
+      {
+        "title": "Qui est Alberto Núñez Feijóo, le grand gagnant des élections en Espagne ?",
+        "source": "France 24",
+        "country": "FR",
+        "link": "https://www.france24.com/fr/vid%C3%A9o/20261130-qui-est-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-le-grand-gagnant-des-%C3%A9lections-en-espagne",
+        "fetched_at": "2026-12-01T05:20:03.007566+00:00"
+      },
+      {
+        "title": "10 choses à savoir sur… Alberto Núñez Feijóo",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/monde/20261130.OBS121481/10-choses-a-savoir-sur-alberto-nunez-feijoo.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Sánchez dimite: ¿quién manda ahora en el PSOE?",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-01/sanchez-dimite-quien-manda-ahora-en-el-psoe.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "\"He votado a Vox contra mi voluntad; hay que limpiar España\": el ex concejal con Pujol que simboliza cómo Gerona echó a Sánchez",
+        "source": "El Mundo",
+        "country": "ES",
+        "link": "https://www.elmundo.es/cataluna/2026/11/30/6b0dd848fdddffa5708b457a.html",
+        "fetched_at": "2026-12-01T05:20:07.523493+00:00"
+      },
+      {
+        "title": "La llamativa calcomanía de Borja Sémper en el cuello con la cara de Alberto Núñez Feijóo tras el triunfo del PP",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/gente/20261130/11697200/llamativa-calcomania-borja-semper-cuello-cara-alberto-nunez-feijoo-triunfo-pp.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Alberto Núñez Feijóo: Der Anti-Sánchez",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Le socialiste Sanchez battu, le conservateur Feijóo va diriger l’Espagne, avec l’aide du parti d’extrême droite Vox qui “voudra être sur la photo”",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/international/europe/2026/11/30/le-socialiste-sanchez-battu-le-conservateur-feijoo-va-diriger-lespagne-avec-laide-du-parti-dextreme-droite-vox-qui-voudra-etre-sur-la-photo-4GUSQ5MUX5CFBIJHLFGBUSL45U/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "La Vanguardia": 3,
+      "El País": 3,
+      "El Mundo": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 6,
+    "avg_similarity": 0.746,
+    "min_representative_similarity": 0.647,
+    "articles": [
+      {
+        "title": "La justice américaine suspend l’exécution de l’auteur d’une tuerie sur une base militaire du Texas",
+        "source": "Ouest-France",
+        "country": "FR",
+        "link": "https://www.ouest-france.fr/monde/etats-unis/la-justice-americaine-suspend-lexecution-de-lauteur-dune-tuerie-sur-une-base-militaire-du-texas-76952d4a-ed14-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "fetched_at": "2026-12-01T05:20:05.597458+00:00"
+      },
+      {
+        "title": "Un juez suspende la primera ejecución por fusilamiento militar en EE.UU. desde la Segunda Guerra Mundial",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/internacional/20261201/11697733/juez-suspende-primera-ejecucion-fusilamiento-militar-ee-uu-segunda-guerra-mundial.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+        "source": "BBC World",
+        "country": "UK",
+        "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+        "fetched_at": "2026-12-01T05:20:09.435237+00:00"
+      },
+      {
+        "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+        "source": "The Guardian",
+        "country": "UK",
+        "link": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+        "fetched_at": "2026-12-01T05:20:10.034187+00:00"
+      },
+      {
+        "title": "Judge halts firing squad execution of mass killer",
+        "source": "Sky News",
+        "country": "UK",
+        "link": "https://news.sky.com/story/judge-halts-firing-squad-execution-of-fort-hood-shooter-who-killed-13-people-13618595",
+        "fetched_at": "2026-12-01T05:20:11.491950+00:00"
+      },
+      {
+        "title": "La justice américaine suspend l'exécution de l'auteur d'une tuerie sur une base militaire",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/international/amerique/2026/12/01/la-justice-americaine-suspend-lexecution-de-lauteur-dune-tuerie-sur-une-base-militaire-76QR7BC7EJGZLOMOK3DKTFN6VE/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 4,
+    "avg_similarity": 0.69,
+    "min_representative_similarity": 0.716,
+    "articles": [
+      {
+        "title": "Quiz. COP31 : 12 questions sur le climat avant  d’entamer les négociations",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/les-jeux-de-l-obs/20261109.OBS119992/quiz-cop31-12-questions-sur-le-climat-avant-d-entamer-les-negociations.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "La penitencia climática del progreso industrial",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/participacion/red-lectores/20261130/11694093/penitencia-climatica-progreso-industrial.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Umweltpolitik: Wege aus dem Klimatrotz",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/un-klimakonferenz-in-antalya-gescheitert-wie-geht-es-weiter-201716739.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Ilmastonmuutos | Yhdysvaltojen pitää palata ilmastonmuutoksen torjujaksi",
+        "source": "Helsingin Sanomat",
+        "country": "FI",
+        "link": "https://www.hs.fi/nakemys/art-2000012435857.html",
+        "fetched_at": "2026-12-01T05:20:31.579044+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Frankfurter Allgemeine": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 4,
+    "avg_similarity": 0.731,
+    "min_representative_similarity": 0.723,
+    "articles": [
+      {
+        "title": "De cómo el tenis italiano se ha aupado al trono y ha decidido quedarse",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/deportes/tenis/20261130/11696890/como-tenis-italiano-aupado-trono-decidido-quedarse.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Deutsche Tenniskrise: Es kann nicht nur einen geben",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/sport/mehr-sport/hinter-alexander-zverev-herrscht-im-deutschen-tennis-flaute-201730398.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Italia regina del tennis, Musetti: 'Ora punto al numero tre al mondo'",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/30/italia-regina-del-tennis-musetti-ora-punto-al-numero-tre-al-mondo_0027c7fd-27a7-4f26-b1b5-61f4b9e8e3f4.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "Tennis-Forum+: Saisonausklang",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/jetzt/livebericht/3000000302630/tennis-forum?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 5,
+    "avg_similarity": 0.68,
+    "min_representative_similarity": 0.689,
+    "articles": [
+      {
+        "title": "Amodei vs. Altman: How the Race for AI Dominance Is Increasing the Risks",
+        "source": "Der Spiegel",
+        "country": "DE",
+        "link": "https://www.spiegel.de/international/business/amodei-vs-altman-how-the-race-for-ai-dominance-is-increasing-the-risks-a-0aa34d2c-c3a2-466f-9925-831a0e5a2213#ref=rss",
+        "fetched_at": "2026-12-01T05:20:13.456663+00:00"
+      },
+      {
+        "title": "Weiterbildung: Die besten KI-Kurse für Einsteiger und Entscheider",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/fuer-2026-die-besten-ki-kurse-fuer-einsteiger-und-entscheider-accg-200376858.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Anthropic neemt langer de tijd voor ontwikkeling van nieuw AI-model: ‘We hebben hogere veiligheidsstandaarden nodig’",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/tech/anthropic-neemt-langer-de-tijd-voor-ontwikkeling-van-nieuw-ai-model-we-hebben-hogere-veiligheidsstandaarden-nodig~b7417701/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "Jongeren moeten hun denken door AI ‘laten verrijken en niet vervangen’, vinden onderzoekers",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/26/studenten-moeten-hun-denken-door-ai-laten-verrijken-en-niet-vervangen-vinden-onderzoekers-a4942264",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      },
+      {
+        "title": "Wenn die KI übernimmt: Wir sparen an der Expertise von morgen",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000350700/wenn-die-ki-uebernimmt-wir-sparen-an-der-expertise-von-morgen?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Der Standard": 2,
+      "Frankfurter Allgemeine": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 5,
+    "avg_similarity": 0.815,
+    "min_representative_similarity": 0.806,
+    "articles": [
+      {
+        "title": "LIVE | ’Russisch vrachtschip voor Egyptische kust gezonken: aangevallen door kleine vaartuigen en drones’",
+        "source": "De Telegraaf",
+        "country": "NL",
+        "link": "https://www.telegraaf.nl/buitenland/live-russisch-vrachtschip-voor-egyptische-kust-gezonken-aangevallen-door-kleine-vaartuigen-en-drones/165289016.html",
+        "fetched_at": "2026-12-01T05:20:22.106618+00:00"
+      },
+      {
+        "title": "Reuters: Russisch vrachtschip vermoedelijk gezonken voor de kust van Egypte",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/buitenland/reuters-russisch-vrachtschip-vermoedelijk-gezonken-voor-de-kust-van-egypte~b1338fef6/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "Wie Russland im Mittelmeer Jagd auf ein ukrainisches Drohnen-Mutterschiff macht",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351544/wie-russland-im-mittelmeer-jagd-auf-ein-ukrainisches-drohnen-mutterschiff-macht?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      },
+      {
+        "title": "Nach Angriff: Russisches Frachtschiff vor Ägypten gesunken",
+        "source": "Kurier",
+        "country": "AT",
+        "link": "https://kurier.at/politik/ausland/baltic-leader-frachtschiff-russland-gesunken-angriff-drohnen/403209656",
+        "fetched_at": "2026-12-01T05:20:29.653192+00:00"
+      },
+      {
+        "title": "Reuters: Egiptuse ranniku lähedal uppus Vene kaubalaev",
+        "source": "Postimees",
+        "country": "EE",
+        "link": "https://pmo.ee/8593009",
+        "fetched_at": "2026-12-01T05:20:36.422168+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 4,
+    "avg_similarity": 0.75,
+    "min_representative_similarity": 0.715,
+    "articles": [
+      {
+        "title": "IA : Anthropic annonce ralentir de six semaines le rythme de développement de son nouveau modèle",
+        "source": "Le Monde",
+        "country": "FR",
+        "link": "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
+        "fetched_at": "2026-12-01T05:20:01.738154+00:00"
+      },
+      {
+        "title": "Anthropic a ralenti le rythme de développement de son nouveau modèle d’intelligence artificielle",
+        "source": "Ouest-France",
+        "country": "FR",
+        "link": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/anthropic-a-ralenti-le-rythme-de-developpement-de-son-nouveau-modele-dintelligence-artificielle-40065f84-ed13-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "fetched_at": "2026-12-01T05:20:05.597458+00:00"
+      },
+      {
+        "title": "Anthropic retrasa otro modelo de IA por su peligro y pide normas para ralentizar su desarrollo",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/vida/20261130/11697351/anthropic-retrasa-modelo-ia-peligro-pide-normas-ralentizar-desarrollo.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Szándékosan lassítja az Anthropic egy MI-modelljének fejlesztését, hogy több időt fordíthasson a biztonság javítására",
+        "source": "Telex.hu",
+        "country": "HU",
+        "link": "https://telex.hu/techtud/2026/11/30/anthropic-6-het-uj-modell-kesleltetes-claude-amodei",
+        "fetched_at": "2026-12-01T05:20:34.925734+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 4,
+    "avg_similarity": 0.717,
+    "min_representative_similarity": 0.718,
+    "articles": [
+      {
+        "title": "Macron tacle « l’arrogance » de Le Pen : pourquoi le budget de l’UE s’invite dans la présidentielle ?",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/monde/20261127.OBS121366/macron-tacle-l-arrogance-de-le-pen-pourquoi-le-budget-de-l-ue-s-invite-dans-la-presidentielle.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "EU-Budget: Dann war es den sparsamen Staaten um Deutschland zu viel",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/wirtschaft/eu-haushalt-das-scheitern-des-sondergipfels-wirft-zweifel-auf-accg-201721661.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Le fisc français confond les euros et les francs : une commune forcée de payer près de 100 000 euros",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/international/europe/2026/11/30/le-fisc-francais-confond-les-euros-et-les-francs-une-commune-forcee-de-payer-pres-de-100-000-euros-UY33HP5L2NGLJDNFR332O3FP74/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 4,
+    "avg_similarity": 0.748,
+    "min_representative_similarity": 0.771,
+    "articles": [
+      {
+        "title": "¿Y el pucherazo?",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/opinion/2026-12-01/y-el-pucherazo.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Destetar, ese infinitivo",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/comer/opinion/20261129/11693244/destetar-ese-infinitivo.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Duifje op zijn kop, duifje in duikvlucht",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/06/duifje-op-zijn-kop-duifje-in-duikvlucht-a4939869",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      },
+      {
+        "title": "Reine Ablenkung!",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000253356/finde-den-fehler?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "El País": 1,
+      "NRC": 2
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 4,
+    "avg_similarity": 0.7,
+    "min_representative_similarity": 0.696,
+    "articles": [
+      {
+        "title": "Agenda exterior y europea de urgencia",
+        "source": "El Mundo",
+        "country": "ES",
+        "link": "https://www.elmundo.es/internacional/2026/12/01/6b0dae79fdddffcb278b45b8.html",
+        "fetched_at": "2026-12-01T05:20:07.523493+00:00"
+      },
+      {
+        "title": "Gobierno, oposición y Europa",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/opinion/20261201/11697275/gobierno-oposicion-europa.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Nuvole nere nei cieli d’Europa: l’avanzata dei sovranismi e la lezione per i progressisti",
+        "source": "La Repubblica",
+        "country": "IT",
+        "link": "https://www.repubblica.it/politica/2026/12/01/news/europa_avanzata_nazionalismi_lezione_progressisti-425761816/",
+        "fetched_at": "2026-12-01T05:20:19.252793+00:00"
+      },
+      {
+        "title": "Die Zeiten für linke Kräfte in der EU werden immer härter",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351726/die-zeiten-fuer-linke-kraefte-in-der-eu-werden-immer-haerter?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 4,
+    "avg_similarity": 0.867,
+    "min_representative_similarity": 0.822,
+    "articles": [
+      {
+        "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Polens Präsident: Nawrocki legt Veto gegen Lockerung der Abtreibungsregeln ein",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/politik/ausland/polens-praesident-nawrocki-legt-veto-gegen-lockerung-der-abtreibungsregeln-ein-201732090.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Polens Präsident stoppt Lockerung des Abtreibungsrechts",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351868/polens-pr228sident-stoppt-lockerung-des-abtreibungsrechts?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      },
+      {
+        "title": "Az abortuszt liberalizáló két törvényjavaslatot vétózott meg a lengyel elnök",
+        "source": "Telex.hu",
+        "country": "HU",
+        "link": "https://telex.hu/kulfold/2026/11/30/abortusz-liberalizalas-lengyel-elnok-karol-nawrocki-torveny-veto",
+        "fetched_at": "2026-12-01T05:20:34.925734+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 4,
+    "avg_similarity": 0.692,
+    "min_representative_similarity": 0.684,
+    "articles": [
+      {
+        "title": "Die Rente wird zu einer Frage des Vertrauens",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Altersvorsorge-Rechner: Mehrere Hundert Euro pro Monat Unterschied im Ruhestand möglich",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/finanzen/altersvorsorgedepot-besser-als-ein-etf-sparplan-201652753.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Pensioni minime 2027, aumento quasi dimezzato per 1,7 milioni di pensionati: senza la maggiorazione la rivalutazione reale scende all’1,88%",
+        "source": "Il Sole 24 Ore",
+        "country": "IT",
+        "link": "https://www.ilsole24ore.com/art/pensioni-minime-2027-aumento-quasi-dimezzato-17-milioni-pensionati-senza-maggiorazione-rivalutazione-reale-scende-all-188percento-AJOTcUXC",
+        "fetched_at": "2026-12-01T05:20:21.390704+00:00"
+      },
+      {
+        "title": "Advies: compensatie mislopen pensioen door baanwissel ‘onmogelijk’, hooguit eenmalig gebaar",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/politiek/advies-compensatie-mislopen-pensioen-door-baanwissel-onmogelijk-hooguit-eenmalig-gebaar~bc5ea1e7/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Frankfurter Allgemeine": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 4,
+    "avg_similarity": 0.804,
+    "min_representative_similarity": 0.789,
+    "articles": [
+      {
+        "title": "F.A.Z. Frühdenker: Wer führt künftig die Demokraten im US-Senat?",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wer-fuehrt-kuenftig-die-demokraten-im-us-senat-f-a-z-fruehdenker-201732212.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Democraten in de Senaat kiezen fractievoorzitter: wordt het na tien jaar Schumer toch de progressieve Van Hollen?",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "US-Demokraten wählen künftigen Mehrheitsführer im Senat",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351882/us-demokraten-w228hlen-k252nftigen-mehrheitsf252hrer-im-senat?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      },
+      {
+        "title": "Schumer vs. Van Hollen: US-Demokraten wählen Mehrheitsführer im Senat",
+        "source": "Kurier",
+        "country": "AT",
+        "link": "https://kurier.at/politik/ausland/schumer-van-hollen-usa-demokraten-senat-wahl-mehrheitsfuehrer/403209655",
+        "fetched_at": "2026-12-01T05:20:29.653192+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.709,
+    "min_representative_similarity": 0.705,
+    "articles": [
+      {
+        "title": "Au sommet contre l’oligarchie de Gabriel Zucman : « Taxer les milliardaires ne suffira pas »",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/idees/20261121.OBS120338/au-sommet-contre-l-oligarchie-de-gabriel-zucman-taxer-les-milliardaires-ne-suffira-pas.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Der Fall Döpfner: Die bedürftigen Milliardäre",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/doepfner-steuer-und-eine-halbe-milliarde-die-luecke-im-system-201709890.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Saint-Amans: “Solo una soglia alta può far passare la tassa ai super ricchi”",
+        "source": "La Repubblica",
+        "country": "IT",
+        "link": "https://www.repubblica.it/economia/2026/12/01/news/patrimoniale_saint-amans_intervista-425761998/",
+        "fetched_at": "2026-12-01T05:20:19.252793+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Frankfurter Allgemeine": 2
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.715,
+    "min_representative_similarity": 0.734,
+    "articles": [
+      {
+        "title": "Derrière la crainte d’une apocalypse provoquée par l’IA, une philosophie potentiellement toxique",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/economie/20261114.OBS120114/derriere-la-crainte-d-une-apocalypse-provoquee-par-l-ia-une-philosophie-potentiellement-toxique.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Sí, debemos sentir pánico por la IA",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/ideas/2026-11-29/si-debemos-sentir-panico-por-la-ia.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Waarschuwingen te over: het financiële AI-bouwwerk kan zomaar instorten. ‘Mensen negeren dit catastrofale risico gewoon’",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/27/waarschuwingen-te-over-het-financiele-ai-bouwwerk-kan-zomaar-instorten-mensen-negeren-dit-catastrofale-risico-gewoon-a4942367",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.766,
+    "min_representative_similarity": 0.751,
+    "articles": [
+      {
+        "title": "Sindárov machaca a Gukesh con un juego espléndido en el Mundial de ajedrez",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/ajedrez/actualidad/2026-11-30/sindarov-machaca-a-gukesh-con-un-juego-esplendido-en-el-mundial-de-ajedrez.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh",
+        "source": "Deutsche Welle",
+        "country": "DE",
+        "link": "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-world-4025-rdf",
+        "fetched_at": "2026-12-01T05:20:12.426329+00:00"
+      },
+      {
+        "title": "Schach-WM: Fulminanter Sindarov gewinnt die zweite Partie in Folge",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351883/schach-wm-ein-fulminanter-sindarov-gewinnt-die-zweite-partie-in-folge?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.844,
+    "min_representative_similarity": 0.791,
+    "articles": [
+      {
+        "title": "Trump dice que Israel no debería atacar Irán hasta que se forme el nuevo gobierno en Tel Aviv",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/internacional/20261130/11697218/trump-dice-israel-deberia-atacar-iran-forme-nuevo-gobierno-tel-aviv.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Trump avverte Netanyahu: 'Non attacchi l'Iran prima del nuovo governo'",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/trump-avverte-netanyahu-non-attacchi-liran-prima-del-nuovo-governo_77e4b56d-8a84-4ee4-8f0d-430c218dd2bb.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "Trump mener Israel ikke bør angripe Iran igjen før de har ny regjering",
+        "source": "Aftenposten",
+        "country": "NO",
+        "link": "https://www.aftenposten.no/verden/i/8P6JpW/trump-mener-israel-ikke-boer-angripe-iran-igjen-foer-de-har-ny-regjering?utm_medium=rss",
+        "fetched_at": "2026-12-01T05:20:37.298993+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.711,
+    "min_representative_similarity": 0.724,
+    "articles": [
+      {
+        "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+        "source": "The Guardian",
+        "country": "UK",
+        "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+        "fetched_at": "2026-12-01T05:20:10.034187+00:00"
+      },
+      {
+        "title": "Władze USA ostrzegają firmy przed robieniem interesów w Chinach",
+        "source": "Rzeczpospolita",
+        "country": "PL",
+        "link": "https://www.rp.pl/biznes/art45567631-wladze-usa-ostrzegaja-firmy-przed-robieniem-interesow-w-chinach",
+        "fetched_at": "2026-12-01T05:20:26.108822+00:00"
+      },
+      {
+        "title": "Le marché chinois est devenu \"plus risqué\" pour les entreprises américaines",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/economie/conjoncture/2026/11/30/le-marche-chinois-est-devenu-plus-risque-pour-les-entreprises-americaines-SCGZJQDXGNDD5H7CM7IGGACS6U/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 4,
+    "avg_similarity": 0.841,
+    "min_representative_similarity": 0.784,
+    "articles": [
+      {
+        "title": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-102.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Gefährdungslage: Polizei nimmt gesuchten Mann in Trier fest",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/politik/inland/polizei-nimmt-gesuchten-mann-in-trier-fest-accg-201730702.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Gefährdungslage in Trier: Polizei nimmt gesuchten Mann in Trier fest",
+        "source": "Die Zeit",
+        "country": "DE",
+        "link": "https://www.zeit.de/gesellschaft/2026-11/polizei-nimmt-gesuchten-mann-in-trier-fest",
+        "fetched_at": "2026-12-01T05:20:17.041766+00:00"
+      },
+      {
+        "title": "Großeinsatz und \"Gefährdungslage\" in Trier: Verdächtiger festgenommen",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351807/gefaehrdungslage-weihnachtmarkt-in-deutscher-stadt-trier-von-der-polizei-geschlossen?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Tagesschau": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.713,
+    "min_representative_similarity": 0.723,
+    "articles": [
+      {
+        "title": "Nicolas Sarkozy condamné: le journalisme est une nécessité",
+        "source": "Mediapart",
+        "country": "FR",
+        "link": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-condamne-le-journalisme-est-une-necessite",
+        "fetched_at": "2026-12-01T05:20:03.550987+00:00"
+      },
+      {
+        "title": "« Les journalistes sont harcelés » : en Tunisie, la méthode Kaïs Saïed pour bâillonner les médias indépendants",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/monde/20261127.OBS121393/les-journalistes-sont-harceles-en-tunisie-la-methode-kais-saied-pour-baillonner-les-medias-independants.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Reporter ohne Grenzen will republikseigene \"WZ\" erhalten",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351863/reporter-ohne-grenzen-will-republikseigene-wz-erhalten?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.738,
+    "min_representative_similarity": 0.75,
+    "articles": [
+      {
+        "title": "«Cela ne devrait pas arriver en allant à l’école»: des lycéens dénoncent des fouilles et palpations au faciès",
+        "source": "Mediapart",
+        "country": "FR",
+        "link": "https://www.mediapart.fr/journal/france/301126/cela-ne-devrait-pas-arriver-en-allant-l-ecole-des-lyceens-denoncent-des-fouilles-et-palpations-au-facies",
+        "fetched_at": "2026-12-01T05:20:03.550987+00:00"
+      },
+      {
+        "title": "Mouvement lycéen : « Les jeunes sont confrontés à un système de non-dits sadique et pervers »",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/societe/20261107.OBS119916/mouvement-lyceen-les-jeunes-sont-confrontes-a-un-systeme-de-non-dits-sadique-et-pervers.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Verrechtsing van de jeugd",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/26/verrechtsing-van-de-jeugd-a4942381",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "L'Obs": 2
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.796,
+    "min_representative_similarity": 0.805,
+    "articles": [
+      {
+        "title": "Apologie du terrorisme: six mois avec sursis pour Rima Hassan, mais pas d’inéligibilité",
+        "source": "Mediapart",
+        "country": "FR",
+        "link": "https://www.mediapart.fr/journal/france/301126/apologie-du-terrorisme-six-mois-avec-sursis-pour-rima-hassan-mais-pas-d-ineligibilite",
+        "fetched_at": "2026-12-01T05:20:03.550987+00:00"
+      },
+      {
+        "title": "Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d’inéligibilité",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/justice/20261130.OBS121462/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Rima Hassan jugée pour apologie du terrorisme : l’eurodéputée LFI condamnée à six mois de prison avec sursis",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/dernieres-depeches/2026/11/30/rima-hassan-jugee-pour-apologie-du-terrorisme-decision-attendue-ce-lundi-NT3S2GXG5NHHBKQG3ACBV3IWWA/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.74,
+    "min_representative_similarity": 0.743,
+    "articles": [
+      {
+        "title": "Sexe, espionnage & IA : l’extraordinaire affaire Nvidia et la chute de Jensen Huang analysées par Pierre Haski",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/le-grand-desordre-mondial/20261114.OBS120122/sexe-espionnage-ia-l-extraordinaire-affaire-nvidia-et-la-chute-de-jensen-huang-analysees-par-pierre-haski.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "PORTRAIT. Jensen Huang, un « parrain de l’IA » au cœur d’un vaudeville mêlant espionnage, adultères et contrebande",
+        "source": "Ouest-France",
+        "country": "FR",
+        "link": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/portrait-jensen-huang-un-parrain-de-lia-au-cur-dun-vaudeville-melant-espionnage-adulteres-et-contrebande-5a3022b8-e80f-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "fetched_at": "2026-12-01T05:20:05.597458+00:00"
+      },
+      {
+        "title": "Jensen Huang: Der unersetzliche Mann",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/jensen-huang-und-donald-trump-wenn-der-geniekult-ueber-allem-steht-201711303.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.711,
+    "min_representative_similarity": 0.722,
+    "articles": [
+      {
+        "title": "La CPI empieza a juzgar a Rodrigo Duterte por su “guerra contra las drogas”",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/internacional/20261130/11696813/cpi-empieza-juzgar-rodrigo-duterte-guerra-drogas.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Anti-Drogen-Krieg auf den Philippinen: Duterte steht vor seinen Richtern – und plädiert auf unschuldig",
+        "source": "Süddeutsche Zeitung",
+        "country": "DE",
+        "link": "https://www.sueddeutsche.de/politik/internationaler-strafgerichtshof-duterte-den-haag-philippinen-prozess-li.3587347",
+        "fetched_at": "2026-12-01T05:20:15.623129+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.761,
+    "min_representative_similarity": 0.761,
+    "articles": [
+      {
+        "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+        "source": "BBC World",
+        "country": "UK",
+        "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+        "fetched_at": "2026-12-01T05:20:09.435237+00:00"
+      },
+      {
+        "title": "Libanon arresteert voormalig medewerker Assad vanwege dodelijke chemische aanval bij Damascus in 2013",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/buitenland/libanon-arresteert-voormalig-medewerker-assad-vanwege-dodelijke-chemische-aanval-bij-damascus-in-2013~bf49a3cc/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "Libanon arresteert Syrische oud-generaal die verdacht wordt van gifgasaanval op burgers",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/02/28/liveblog-iran-a4921056",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.734,
+    "min_representative_similarity": 0.698,
+    "articles": [
+      {
+        "title": "Harry-Potter-Weihnachtsmarkt: Die Entzauberung der Welt",
+        "source": "Süddeutsche Zeitung",
+        "country": "DE",
+        "link": "https://www.sueddeutsche.de/medien/harry-potter-weihnachtsmarkt-muenchen-li.3588331",
+        "fetched_at": "2026-12-01T05:20:15.623129+00:00"
+      },
+      {
+        "title": "HBO Max: Harry-Potter-Weihnachtsmarkt in München lockt Tausende Fans auf die Praterinsel",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/video/harry-potter-weihnachtsmarkt-in-muenchen-lockt-tausende-fans-auf-die-praterinsel-201727655.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Harry-Potter-Weihnachtsmarkt in München: Viel Hype, wenig Zauber",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351710/harry-potter-weihnachtsmarkt-in-muenchen-viel-hype-wenig-zauber?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Süddeutsche Zeitung": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.848,
+    "min_representative_similarity": 0.846,
+    "articles": [
+      {
+        "title": "Fahndung nach Täter: Professor der Hochschule Hannover lebensgefährlich verletzt",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/hochschule-hannover-professor-auf-campus-lebensgefaehrlich-verletzt-201732250.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Täter flüchtig: Professor bei Angriff an Uni Hannover lebensgefährlich verletzt",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351886/professor-in-uni-hannover-lebensgef228hrlich-verletzt?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      },
+      {
+        "title": "Mehrere Stiche: Professor an Uni lebensgefährlich verletzt",
+        "source": "Kurier",
+        "country": "AT",
+        "link": "https://kurier.at/chronik/welt/uni-hannover-hochschule-professor-schwer-verletzt-messer-deutschland/403209660",
+        "fetched_at": "2026-12-01T05:20:29.653192+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.732,
+    "min_representative_similarity": 0.768,
+    "articles": [
+      {
+        "title": "Ratschläge für Unentschlossene: Die Weihnachtsempfehlungen der Redaktion",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/geschenktipps-zu-weihnachten-aus-dem-feuilleton-201710072.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Charity-Events vor Weihnachten: »Kindern sollte man gute Taten nicht aufdrängen«",
+        "source": "Die Zeit",
+        "country": "DE",
+        "link": "https://www.zeit.de/familie/2026-12/charity-events-weihnachten-kinder-empathie-familienrat",
+        "fetched_at": "2026-12-01T05:20:17.041766+00:00"
+      },
+      {
+        "title": "Getrennte Eltern: Wem steht Weihnachten mit dem Kind zu?",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000350954/getrennte-eltern-wem-steht-weihnachten-mit-dem-kind-zu?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.863,
+    "min_representative_similarity": 0.867,
+    "articles": [
+      {
+        "title": "Beach Boys-zanger Mike Love stierf aan hartstilstand",
+        "source": "De Telegraaf",
+        "country": "NL",
+        "link": "https://www.telegraaf.nl/entertainment/sterren/beach-boys-zanger-mike-love-stierf-aan-hartstilstand/165346331.html",
+        "fetched_at": "2026-12-01T05:20:22.106618+00:00"
+      },
+      {
+        "title": "Beach Boys-zanger en -mede-oprichter Mike Love (85) overleden",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/29/beach-boys-zanger-en-mede-oprichter-mike-love-85-overleden-a4942532",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      },
+      {
+        "title": "Mike Love, cofondateur des Beach Boys, est décédé à 85 ans",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/culture/musique/2026/11/29/mike-love-cofondateur-des-beach-boys-est-decede-a-85-ans-LQFER7L6SFGGTBOCVWNA5WOS6Y/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.814,
+    "min_representative_similarity": 0.814,
+    "articles": [
+      {
+        "title": "Los Angeles se prépare à une violente tempête, inondations attendues",
+        "source": "Le Monde",
+        "country": "FR",
+        "link": "https://www.lemonde.fr/planete/article/2026/11/30/los-angeles-se-prepare-a-une-violente-tempete-inondations-attendues_6816693_3244.html",
+        "fetched_at": "2026-12-01T05:20:01.738154+00:00"
+      },
+      {
+        "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+        "source": "BBC World",
+        "country": "UK",
+        "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+        "fetched_at": "2026-12-01T05:20:09.435237+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.834,
+    "min_representative_similarity": 0.834,
+    "articles": [
+      {
+        "title": "En Iran, une blogueuse condamnée à mort pour le partage d'une photo d'impact de missile",
+        "source": "France 24",
+        "country": "FR",
+        "link": "https://www.france24.com/fr/moyen-orient/20261130-iran-blogueuse-iranienne-condamnee-a-mort-partage-photo-missile",
+        "fetched_at": "2026-12-01T05:20:03.007566+00:00"
+      },
+      {
+        "title": "NGOs: Iranischer Bloggerin droht nach Posting Hinrichtung",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351874/ngos-iranischer-bloggerin-droht-nach-posting-hinrichtung?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.788,
+    "min_representative_similarity": 0.788,
+    "articles": [
+      {
+        "title": "Pourquoi Taïwan reste optimiste face aux menaces de l’impérialisme chinois",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/le-grand-desordre-mondial/20261130.OBS121473/pourquoi-taiwan-reste-optimiste-face-aux-menaces-de-l-imperialisme-chinois.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.731,
+    "min_representative_similarity": 0.731,
+    "articles": [
+      {
+        "title": "Comment le cinéma communautaire chrétien tisse sa toile en France",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/cinema/20261129.OBS121429/comment-le-cinema-communautaire-chretien-tisse-sa-toile-en-france.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "“Una película blasfema que deshonra a las religiosas”: cuando la censura francesa convirtió a ‘La religiosa’ en un exitoso escándalo",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/icon/2026-12-01/una-pelicula-blasfema-que-deshonra-a-las-religiosas-cuando-la-censura-francesa-convirtio-a-la-religiosa-en-un-exitoso-escandalo.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.769,
+    "min_representative_similarity": 0.769,
+    "articles": [
+      {
+        "title": "« La défense des droits des femmes ne peut exister sans la protection réelle des femmes étrangères victimes de violences »",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/opinions/20261125.OBS120445/la-defense-des-droits-des-femmes-ne-peut-exister-sans-la-protection-reelle-des-femmes-etrangeres-victimes-de-violences.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Frauenfeindliche Verrohung",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351815/frauenfeindliche-verrohung?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "L'Obs": 1,
+      "Der Standard": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.787,
+    "min_representative_similarity": 0.787,
+    "articles": [
+      {
+        "title": "Immobilier en Corse : les prix s’envolent",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/immobilier/20261008.OBS119035/immobilier-en-corse-les-prix-s-envolent.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Immobilier : comment fixe-t-on le prix d’un bien d’exception ?",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/economie/immo/2026/11/30/immobilier-comment-fixe-t-on-le-prix-dun-bien-dexception-XERSI6T2PVAJNP2JOLTF6L5JVE/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "L'Obs": 4
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.738,
+    "min_representative_similarity": 0.738,
+    "articles": [
+      {
+        "title": "Des chercheurs ont provoqué un « AVC » chez une IA : voici ce qu’ils ont découvert",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/sciences/20261119.OBS120272/des-chercheurs-ont-provoque-un-avc-chez-une-ia-voici-ce-qu-ils-ont-decouvert.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Wenn die KI eine Diagnose übersieht: Wer haftet für den Fehler?",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000348577/wenn-die-ki-eine-diagnose-uebersieht-wer-haftet-fuer-den-fehler?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.752,
+    "min_representative_similarity": 0.752,
+    "articles": [
+      {
+        "title": "« Les mobilisations ont permis de bousculer le gouvernement » : entre 106 000 et 200 000 manifestants  pour l’acte V du mouvement contre la vie chère",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/social/20261114.OBS120138/un-peuple-entier-est-en-train-de-se-lever-entre-106-000-et-200-000-manifestants-dans-la-rue-pour-l-acte-v-du-mouvement-contre-la-vie-chere.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Protestas en una cincuentena de ciudades contra el posible gobierno de PP y Vox",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/politica/20261130/11697476/protestas-cincuentena-municipios-catalanes-eventual-pacto-gobierno-pp-vox.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.73,
+    "min_representative_similarity": 0.73,
+    "articles": [
+      {
+        "title": "« Ma gynéco n’est pas ouverte au dialogue » : comment les femmes se retrouvent seules face à la ménopause",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/societe/20261128.OBS121397/ma-gyneco-n-est-pas-ouverte-au-dialogue-comment-les-femmes-se-retrouvent-seules-face-a-la-menopause.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Nueva cobertura por menopausia incapacitante: “Si hubiéramos estado informadas desde los 40, no habría que pedir baja”",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/sociedad/2026-12-01/nueva-cobertura-por-menopausia-incapacitante-si-hubieramos-estado-informadas-desde-los-40-no-habria-que-pedir-baja.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.734,
+    "min_representative_similarity": 0.734,
+    "articles": [
+      {
+        "title": "Pourquoi Netflix va de plus en plus mal : les 9 raisons qui fragilisent le géant du streaming",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/culture/20261114.OBS120140/pourquoi-netflix-va-de-plus-en-plus-mal-les-9-raisons-qui-fragilisent-le-geant-du-streaming.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Italia | Oikeus määräsi Netflixille sakot penisvitsin takia",
+        "source": "Helsingin Sanomat",
+        "country": "FI",
+        "link": "https://www.hs.fi/popkulttuuri/art-2000012448320.html",
+        "fetched_at": "2026-12-01T05:20:31.579044+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.732,
+    "min_representative_similarity": 0.732,
+    "articles": [
+      {
+        "title": "Black Friday : les mauvaises affaires de l’IA",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/economie/20261120.OBS120284/black-friday-les-mauvaises-affaires-de-l-ia.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Von Riemann bis \"GTA 6\": Was KI diese Woche alles geknackt hat",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351495/von-riemann-bis-gta-6-was-ki-diese-woche-alles-geknackt-hat?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.724,
+    "min_representative_similarity": 0.724,
+    "articles": [
+      {
+        "title": "L’IA, une chance ou un obstacle à l’entrée des jeunes sur le marché du travail ?",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/economie/20261110.OBS120007/l-ia-une-chance-ou-un-obstacle-a-l-entree-des-jeunes-sur-le-marche-du-travail.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      },
+      {
+        "title": "Žádné jistoty, práce mladistvých či mafie. Čím lákají a odrazují výdělky přes aplikace",
+        "source": "iDNES.cz",
+        "country": "CZ",
+        "link": "https://www.idnes.cz/zpravy/domaci/prace-pres-platformu-aplikace-kuryr-taxi-pracovnepravni-ochrana-regulace-juchelka.A261130_192524_domaci_krou#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "fetched_at": "2026-12-01T05:20:34.221400+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.866,
+    "min_representative_similarity": 0.866,
+    "articles": [
+      {
+        "title": "Guerre en Ukraine : un mort et deux blessés à Zaporijjia cette nuit, l’Estonie a fermé sa frontière avec la Russie… Le point sur la nuit",
+        "source": "Ouest-France",
+        "country": "FR",
+        "link": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-lestonie-a-ferme-sa-frontiere-avec-la-russie-discussions-de-garanties-de-securite-concretes-le-point-sur-la-nuit-4213512c-ed0b-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "fetched_at": "2026-12-01T05:20:05.597458+00:00"
+      },
+      {
+        "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.728,
+    "min_representative_similarity": 0.728,
+    "articles": [
+      {
+        "title": "Le Premier ministre canadien, Mark Carney, dénonce l’annulation des épreuves sportives ayant banni les athlètes russes",
+        "source": "Ouest-France",
+        "country": "FR",
+        "link": "https://www.ouest-france.fr/sport/le-premier-ministre-canadien-mark-carney-denonce-lannulation-des-epreuves-sportives-ayant-banni-les-athletes-russes-a39dae1a-ed0b-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "fetched_at": "2026-12-01T05:20:05.597458+00:00"
+      },
+      {
+        "title": "Canada's Prime Minister Carney slams World Aquatics for revoking Montreal event over Russian athlete ban",
+        "source": "The Kyiv Independent",
+        "country": "UA",
+        "link": "https://kyivindependent.com/canadas-prime-minister-carney-slams-world-aquatics-for-revoking-montreal-event-over-russian-athlete-ban/",
+        "fetched_at": "2026-12-01T05:20:38.617795+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.722,
+    "min_representative_similarity": 0.722,
+    "articles": [
+      {
+        "title": "El acelerón del coche eléctrico reduce la factura de la crisis energética",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/sociedad/branded/impacto-positivo/2026-11-30/el-aceleron-del-coche-electrico-reduce-la-factura-de-la-crisis-energetica.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Elektrische auto’s gaan veel te hard",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/27/elektrische-autos-gaan-veel-te-hard-a4941513",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.777,
+    "min_representative_similarity": 0.777,
+    "articles": [
+      {
+        "title": "La ‘despechá’, el corrupto y el infiel",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/opinion/2026-12-01/la-despecha-el-corrupto-y-el-infiel.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "L’ombra della corruzione per archiviare l’inchiesta: indagati Sempio, il padre e gli avvocati",
+        "source": "La Repubblica",
+        "country": "IT",
+        "link": "https://milano.repubblica.it/cronaca/2026/11/30/news/garlasco_inchiesta_corruzione_perquisizione_simone_grassi_ex_avvocato_andrea_sempio-425759901/",
+        "fetched_at": "2026-12-01T05:20:19.252793+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.762,
+    "min_representative_similarity": 0.762,
+    "articles": [
+      {
+        "title": "Un hombre, herido grave al atrincherarse en un piso en Madrid y atacar a la policía con un cuchillo",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/espana/madrid/2026-11-30/un-hombre-herido-grave-al-atrincherarse-en-latina-y-atacar-a-la-policia-con-un-cuchillo.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Un homme grièvement blessé par un coup de couteau près de la gare de Gand-Saint-Pierre",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/regions/flandre/2026/11/30/un-homme-grievement-blesse-par-un-coup-de-couteau-pres-de-la-gare-de-gand-saint-pierre-DNN3DJ7BF5EORDMG2M3VHACT2E/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.767,
+    "min_representative_similarity": 0.767,
+    "articles": [
+      {
+        "title": "Qué ver en televisión tras las elecciones del 29N: las cadenas se renuevan con el estreno de cinco nuevos programas y una serie en seis días",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/television/2026-11-30/que-ver-en-television-tras-las-elecciones-del-29n-el-estreno-de-cinco-nuevos-programas-y-una-serie-en-una-semana.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Televisio | Viisi uutuusohjelmaa, jotka saamme ruutuun tällä viikolla",
+        "source": "Helsingin Sanomat",
+        "country": "FI",
+        "link": "https://www.hs.fi/popkulttuuri/art-2000012439499.html",
+        "fetched_at": "2026-12-01T05:20:31.579044+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.728,
+    "min_representative_similarity": 0.728,
+    "articles": [
+      {
+        "title": "Los árboles de Navidad artificiales que triunfan en Amazon por su aspecto natural y fácil montaje",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/escaparate/estilo-de-vida/mejores-arboles-de-navidad.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Adventní bizár. Podívejte se na nejšílenější vánoční stromky světa",
+        "source": "iDNES.cz",
+        "country": "CZ",
+        "link": "https://www.idnes.cz/zpravy/zahranicni/vanocni-strom-advent-vanoce-vanocni-trhy-vyzdoba-londyn.A261130_153131_zahranicni_aya/foto#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "fetched_at": "2026-12-01T05:20:34.221400+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.765,
+    "min_representative_similarity": 0.765,
+    "articles": [
+      {
+        "title": "Las mejores ofertas del Cyber Monday en tecnología, electrónica, hogar y mucho más",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/comprar/cyber-monday/20261130/11694780/cyber-monday-2026-mejores-ofertas-tecnologia-electronica-hogar.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Cyber Monday 2026: The best deals, advice and expert analysis from this year’s sales",
+        "source": "The Telegraph",
+        "country": "UK",
+        "link": "https://www.telegraph.co.uk/recommended/black-friday/cyber-monday-2026-live-deals/",
+        "fetched_at": "2026-12-01T05:20:10.850781+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "La Vanguardia": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.826,
+    "min_representative_similarity": 0.826,
+    "articles": [
+      {
+        "title": "Anthropic prepara un anuncio sobre seguridad de una parte del cifrado que protege internet",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/vida/20261130/11697404/anthropic-prepara-anuncio-sobre-seguridad-parte-cifrado-protege-internet.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Kyber­turvallisuus | Anthropic kertoo löytäneensä teoreettisen aukon internetiä suojelevassa salauksessa",
+        "source": "Helsingin Sanomat",
+        "country": "FI",
+        "link": "https://www.hs.fi/visio/art-2000012448299.html",
+        "fetched_at": "2026-12-01T05:20:31.579044+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.734,
+    "min_representative_similarity": 0.734,
+    "articles": [
+      {
+        "title": "¡Cuánto hemos cambiado! España a través de la fotografía",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/cultura/20261130/11696377/fotocolectania-florian-ebner-pompidou-hemos-cambiado-espana-traves-fotografia.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      },
+      {
+        "title": "Španělé chtěli změnu. S nováčky ve vládě se můžou dít zajímavé věci, říká expert",
+        "source": "iDNES.cz",
+        "country": "CZ",
+        "link": "https://www.idnes.cz/zpravy/zahranicni/spanelsko-volby-parlament-vlada-vox-psoe-pp-pravice-strana-feijoo-sanchez-abascal.A261130_135527_zahranicni_mikp#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "fetched_at": "2026-12-01T05:20:34.221400+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.788,
+    "min_representative_similarity": 0.788,
+    "articles": [
+      {
+        "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+        "source": "BBC World",
+        "country": "UK",
+        "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+        "fetched_at": "2026-12-01T05:20:09.435237+00:00"
+      },
+      {
+        "title": "Duterte: – Jeg erklærer meg ikke skyldig",
+        "source": "Aftenposten",
+        "country": "NO",
+        "link": "https://www.aftenposten.no/verden/i/g3W6ya/duterte-jeg-erklaerer-meg-ikke-skyldig?utm_medium=rss",
+        "fetched_at": "2026-12-01T05:20:37.298993+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.746,
+    "min_representative_similarity": 0.746,
+    "articles": [
+      {
+        "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+        "source": "BBC World",
+        "country": "UK",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+        "fetched_at": "2026-12-01T05:20:09.435237+00:00"
+      },
+      {
+        "title": "A terhességi vizsgálatról visszafelé szökött meg az őrizetből egy rab Új-Mexikóban",
+        "source": "Telex.hu",
+        "country": "HU",
+        "link": "https://telex.hu/kulfold/2026/11/30/varandos-rab-vizsgalat-rabszallito-szokes-orizetbe-vetel-uj-mexiko-amerika",
+        "fetched_at": "2026-12-01T05:20:34.925734+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.9,
+    "min_representative_similarity": 0.9,
+    "articles": [
+      {
+        "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+        "source": "BBC World",
+        "country": "UK",
+        "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+        "fetched_at": "2026-12-01T05:20:09.435237+00:00"
+      },
+      {
+        "title": "14 francia sportolót vettek őrizetbe Chilében egy régészeti lelőhely feltételezett megrongálása miatt",
+        "source": "Telex.hu",
+        "country": "HU",
+        "link": "https://telex.hu/kulfold/2026/11/30/14-francia-sportolo-chile-orizetbe-vetel-meggyalazas-regeszeti-lelohely",
+        "fetched_at": "2026-12-01T05:20:34.925734+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.792,
+    "min_representative_similarity": 0.792,
+    "articles": [
+      {
+        "title": "Russian tourist killed in South Africa hippo attack",
+        "source": "BBC World",
+        "country": "UK",
+        "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+        "fetched_at": "2026-12-01T05:20:09.435237+00:00"
+      },
+      {
+        "title": "Una turista russa uccisa da un ippopotamo in Sudafrica",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/una-turista-russa-uccisa-da-un-ippopotamo-in-sudafrica_4e3074c6-74bd-415e-9dd6-9cffc0445d9e.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.73,
+    "min_representative_similarity": 0.73,
+    "articles": [
+      {
+        "title": "Mass deportations and priority for Spaniards: what far-right Vox wants to do in power",
+        "source": "The Guardian",
+        "country": "UK",
+        "link": "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election",
+        "fetched_at": "2026-12-01T05:20:10.034187+00:00"
+      },
+      {
+        "title": "Espanjan vaalitulos | Kävimme läpi, miten Voxin maahan­muutto­politiikka eroaa perus­suomalaisista",
+        "source": "Helsingin Sanomat",
+        "country": "FI",
+        "link": "https://www.hs.fi/maailma/art-2000012427483.html",
+        "fetched_at": "2026-12-01T05:20:31.579044+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.793,
+    "min_representative_similarity": 0.793,
+    "articles": [
+      {
+        "title": "Italian court fines Netflix over movie joke about Michelangelo’s David’s penis",
+        "source": "The Guardian",
+        "country": "UK",
+        "link": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+        "fetched_at": "2026-12-01T05:20:10.034187+00:00"
+      },
+      {
+        "title": "Netflix moet tonnen boete betalen voor schuine grap over het geslachtsdeel van Michelangelo’s David",
+        "source": "De Telegraaf",
+        "country": "NL",
+        "link": "https://www.telegraaf.nl/entertainment/media/netflix-moet-tonnen-boete-betalen-voor-schuine-grap-over-het-geslachtsdeel-van-michelangelos-david/165345953.html",
+        "fetched_at": "2026-12-01T05:20:22.106618+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.731,
+    "min_representative_similarity": 0.731,
+    "articles": [
+      {
+        "title": "US military kills six people in latest strike on boat in Caribbean",
+        "source": "The Guardian",
+        "country": "UK",
+        "link": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
+        "fetched_at": "2026-12-01T05:20:10.034187+00:00"
+      },
+      {
+        "title": "US-Militär meldet sechs Tote bei Angriff auf mutmaßliches Schmugglerboot",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351889/us-milit228r-sechs-tote-bei-angriff-auf-mutma223liches-schmugglerboot?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.85,
+    "min_representative_similarity": 0.85,
+    "articles": [
+      {
+        "title": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Opnieuw Amerikaanse aanval op 'drugsboot' in Caribisch gebied: zes doden",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2025/09/19/amerikaanse-politiek-19-september-a4906609",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.776,
+    "min_representative_similarity": 0.776,
+    "articles": [
+      {
+        "title": "Internationaler Strafgerichtshof: Recht sprechen unter Sanktionsdruck",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Het Internationaal Strafhof moet zich bewijzen in zaak-Duterte",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/29/het-internationaal-strafhof-moet-zich-bewijzen-in-zaak-duterte-a4942271",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.75,
+    "min_representative_similarity": 0.75,
+    "articles": [
+      {
+        "title": "Kanzler Merz zu Papstaudienz und politischen Gesprächen in Rom",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/ausland/europa/merz-papst-leo-audienz-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Roma Smart, all’Ex Mattatoio il futuro della Capitale: Cappellini intervista il sindaco Gualtieri",
+        "source": "La Repubblica",
+        "country": "IT",
+        "link": "https://roma.repubblica.it/cronaca/2026/11/25/news/repubblica_insieme_roma_smart_primo_dicembre_mattatoio-425748984/",
+        "fetched_at": "2026-12-01T05:20:19.252793+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.742,
+    "min_representative_similarity": 0.742,
+    "articles": [
+      {
+        "title": "USA: Iran soll Musks Satelliten für Angriffe auf US-Soldaten genutzt haben",
+        "source": "Süddeutsche Zeitung",
+        "country": "DE",
+        "link": "https://www.sueddeutsche.de/politik/iran-starlink-musk-space-x-ukraine-li.3588312",
+        "fetched_at": "2026-12-01T05:20:15.623129+00:00"
+      },
+      {
+        "title": "Of het nu Russische kernsatellieten zijn of de datacenters van Musk: de ruimte vereist meer alertheid",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/27/of-het-nu-russische-kernsatellieten-zijn-of-de-datacenters-van-musk-de-ruimte-vereist-meer-alertheid-a4942465",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.745,
+    "min_representative_similarity": 0.745,
+    "articles": [
+      {
+        "title": "Oper: Wir sind Tote auf Urlaub",
+        "source": "Süddeutsche Zeitung",
+        "country": "DE",
+        "link": "https://www.sueddeutsche.de/kultur/cosa-nostra-nuernberg-falcone-borsellino-mafia-li.3586278",
+        "fetched_at": "2026-12-01T05:20:15.623129+00:00"
+      },
+      {
+        "title": "Operabangers och månsång i världsklass när Operahuset tar avsked",
+        "source": "Dagens Nyheter",
+        "country": "SE",
+        "link": "https://www.dn.se/kultur/operabangers-och-mansang-i-varldsklass-nar-operahuset-tar-avsked/",
+        "fetched_at": "2026-12-01T05:20:30.747667+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.737,
+    "min_representative_similarity": 0.737,
+    "articles": [
+      {
+        "title": "Polen: „Lest Geschichtsbücher!“",
+        "source": "Süddeutsche Zeitung",
+        "country": "DE",
+        "link": "https://www.sueddeutsche.de/kultur/tilda-swinton-warschau-kino-li.3587133",
+        "fetched_at": "2026-12-01T05:20:15.623129+00:00"
+      },
+      {
+        "title": "Magyar Péter: Köszönöm Nagy Ervinnek, hogy példát mutatott",
+        "source": "Telex.hu",
+        "country": "HU",
+        "link": "https://telex.hu/belfold/2026/11/30/parlament-november-30-magyar-peter-napirend-elott-nagy-ervin",
+        "fetched_at": "2026-12-01T05:20:34.925734+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Telex.hu": 2
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.757,
+    "min_representative_similarity": 0.757,
+    "articles": [
+      {
+        "title": "Rüstungsausgaben: Kaum Wachstum, aber viel mehr Schulden",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/wirtschaft/ruestungsausgaben-in-der-eu-kaum-wachstum-aber-steigende-schulden-accg-201729932.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Velkaantuminen | Ikääntyneiden sote-maksujen ulosotot kasvaneet rajusti kahdessa vuodessa",
+        "source": "Helsingin Sanomat",
+        "country": "FI",
+        "link": "https://www.hs.fi/politiikka/art-2000012446875.html",
+        "fetched_at": "2026-12-01T05:20:31.579044+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.737,
+    "min_representative_similarity": 0.737,
+    "articles": [
+      {
+        "title": "Erneuerbares-Energien-Gesetz: Friendly fire in der Energiepolitik",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eeg-reform-friendly-fire-in-der-energiepolitik-201732141.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Günstiger Strom: Sind Energiegemeinschaften die Lösung?",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000346633/guenstiger-strom-sind-energiegemeinschaften-die-loesung?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.727,
+    "min_representative_similarity": 0.727,
+    "articles": [
+      {
+        "title": "Begräbniskirche: Barock im modernen Gewande",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ein-begraebniskirche-fuer-2500-urnen-in-frankfurt-201729437.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Begraafplaats",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/27/begraafplaats-a4942401",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.787,
+    "min_representative_similarity": 0.787,
+    "articles": [
+      {
+        "title": "Fall Fernandes: Nun wird auch wegen Nachstellung gegen Christian Ulmen ermittelt",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/staatsanwaltschaft-ermittelt-wegen-nachstellung-gegen-christian-ulmen-201724605.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Fernandes' Anwälte: Ermittlungen auf Mallorca gegen Ulmen fortgesetzt",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351866/fernandes-anw228lte-ermittlungen-auf-mallorca-gegen-ulmen-fortgesetzt?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.79,
+    "min_representative_similarity": 0.79,
+    "articles": [
+      {
+        "title": "Juan Amador gestorben: Ein Künstler an Herd und Leinwand",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/gesellschaft/starkoch-juan-amador-tot-in-drei-staedten-erkochte-er-sich-jeweils-drei-michelin-sterne-accg-201727402.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Sternekoch Juan Amador – ein Nachruf in drei Gängen",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351817/sternekoch-juan-amador-ein-nachruf-in-drei-gaengen?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Der Standard": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.799,
+    "min_representative_similarity": 0.799,
+    "articles": [
+      {
+        "title": "Liveblog Ukrainekrieg: Selenskyj bereitet sich auf weiteres Treffen mit Trump vor",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-bereitet-sich-auf-weiteres-treffen-mit-trump-vor-faz-110683325.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "„Frieden ist notwendig“: Selenskij bereitet sich auf Treffen mit Trump vor",
+        "source": "Kurier",
+        "country": "AT",
+        "link": "https://kurier.at/politik/ausland/selenskyj-treffen-trump-usa-ukraine-krieg-russland/403209658",
+        "fetched_at": "2026-12-01T05:20:29.653192+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.739,
+    "min_representative_similarity": 0.739,
+    "articles": [
+      {
+        "title": "Winterblues: So tanken wir zuhause auf",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/gegen-winterblues-und-stimmungstief-so-wird-ihr-zuhause-zur-energiequelle-accg-201697944.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      },
+      {
+        "title": "Winterspeck: Steinzeit versus Schlaraffenland",
+        "source": "Kurier",
+        "country": "AT",
+        "link": "https://kurier.at/wissen/gesundheit/winterspeck-steinzeit-versus-schlaraffenland/403204188",
+        "fetched_at": "2026-12-01T05:20:29.653192+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.862,
+    "min_representative_similarity": 0.862,
+    "articles": [
+      {
+        "title": "Treccani, è 'coraggio' la parola per il 2026",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/30/treccani-e-coraggio-la-parola-per-il-2026_462ea5d2-c657-41f9-97e8-a3f667ff050d.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "HÄÄLETUS ⟩ Mis on Tartu aasta tegu 2026?",
+        "source": "Postimees",
+        "country": "EE",
+        "link": "https://pmo.ee/8592977",
+        "fetched_at": "2026-12-01T05:20:36.422168+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.743,
+    "min_representative_similarity": 0.743,
+    "articles": [
+      {
+        "title": "Monossido in un locale, un morto e 11 feriti nel Bolognese",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/monossido-in-un-locale-un-morto-e-feriti-nel-bolognese_fcd49e8e-e802-4136-b736-8c10061d62c9.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "Čelní srážka u Uherského Brodu: jeden mrtvý, pět zraněných",
+        "source": "iDNES.cz",
+        "country": "CZ",
+        "link": "https://www.idnes.cz/zlin/zpravy/nehoda-vozidla-uhersky-brod-slovensko-silnice-policie-zachranka.A261130_184919_zlin-zpravy_mikp#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+        "fetched_at": "2026-12-01T05:20:34.221400+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.856,
+    "min_representative_similarity": 0.856,
+    "articles": [
+      {
+        "title": "Terremoto in Messico nel Chiapas, magnitudo 6,4 al confine con il Guatemala",
+        "source": "Corriere della Sera",
+        "country": "IT",
+        "link": "https://www.corriere.it/esteri/24_maggio_12/terremoto-in-messico-nel-chiapas-magnitudo-6-4-al-confine-con-il-guatemala-037bf6a1-1d06-4f92-8ebe-dbd19a732xlk.shtml",
+        "fetched_at": "2026-12-01T05:20:20.286332+00:00"
+      },
+      {
+        "title": "Un tremblement de terre de 6,8 au sud du Mexique (VIDEO)",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/international/amerique/2026/11/30/un-tremblement-de-terre-de-68-au-sud-du-mexique-video-J4RADZQR6ZES5FZ2HAGJAAVYWE/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.87,
+    "min_representative_similarity": 0.87,
+    "articles": [
+      {
+        "title": "Hologramboom, 56 echte kerstbomen én 2568 lichtsnoeren: Melania Trump onthult kerstversiering in het Witte Huis",
+        "source": "De Telegraaf",
+        "country": "NL",
+        "link": "https://www.telegraaf.nl/buitenland/hologramboom-56-echte-kerstbomen-en-2568-lichtsnoeren-melania-trump-onthult-kerstversiering-in-het-witte-huis/165345903.html",
+        "fetched_at": "2026-12-01T05:20:22.106618+00:00"
+      },
+      {
+        "title": "Hologramgran, apelsiner och bikupor – Melania Trump har julpyntat Vita huset",
+        "source": "Dagens Nyheter",
+        "country": "SE",
+        "link": "https://www.dn.se/sverige/hologramgran-apelsiner-och-bikupor-melania-trump-har-julpyntat-vita-huset/",
+        "fetched_at": "2026-12-01T05:20:30.747667+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.754,
+    "min_representative_similarity": 0.754,
+    "articles": [
+      {
+        "title": "Estland sluit brug richting Russische Sint-Petersburg voor zeker zes maanden vanwege vermeende sabotageactie",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/buitenland/liveblog-hybride-oorlog-rusland-eu-navo~b08413ca/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "Estonia closes road border crossings with Russia, citing 'growing sabotage campaign'",
+        "source": "The Kyiv Independent",
+        "country": "UA",
+        "link": "https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/",
+        "fetched_at": "2026-12-01T05:20:38.617795+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.774,
+    "min_representative_similarity": 0.774,
+    "articles": [
+      {
+        "title": "Sudoku",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/puzzels/sudoku/2026/12/01/",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      },
+      {
+        "title": "Squiggly Sudoku mittel 6585b",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000348455/squiggly-sudoku-s6434b?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Der Standard": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.769,
+    "min_representative_similarity": 0.769,
+    "articles": [
+      {
+        "title": "Iedereen in de stress voor Kerst: wie heeft die deadline eigenlijk bedacht?",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/30/iedereen-in-de-stress-voor-kerst-wie-heeft-die-deadline-eigenlijk-bedacht-a4942582",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      },
+      {
+        "title": "Ist die Vorweihnachtszeit nur noch ein einziger Terminstress?",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351335/ist-die-vorweihnachtszeit-nur-noch-ein-einziger-terminstress?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.755,
+    "min_representative_similarity": 0.755,
+    "articles": [
+      {
+        "title": "Bedwantsen, spionnen en de verdeling van Europa: we moeten het hebben over Jalta",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/25/bedwantsen-spionnen-en-de-verdeling-van-europa-we-moeten-het-hebben-over-jalta-a4942239",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      },
+      {
+        "title": "Amat Levin: Europa skyr inga medel för att avlägsna oönskade människor",
+        "source": "Dagens Nyheter",
+        "country": "SE",
+        "link": "https://www.dn.se/kultur/amat-levin-europa-skyr-inga-medel-for-att-avlagsna-oonskade-manniskor/",
+        "fetched_at": "2026-12-01T05:20:30.747667+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.882,
+    "min_representative_similarity": 0.882,
+    "articles": [
+      {
+        "title": "Le marché de Noël d'une ville allemande fermé temporairement après une possible menace : un homme arrêté",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/international/europe/2026/11/30/le-marche-de-noel-dune-ville-allemande-ferme-apres-une-possible-menace-les-autorites-deployees-sur-place-FB4FX2XZYRG2XIWC6KJ6PCO7CU/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      },
+      {
+        "title": "Julemarked i tyske Trier stengt etter mulig trussel",
+        "source": "Aftenposten",
+        "country": "NO",
+        "link": "https://www.aftenposten.no/norge/i/WmORQK/julemarked-i-tyske-trier-stengt-etter-mulig-trussel?utm_medium=rss",
+        "fetched_at": "2026-12-01T05:20:37.298993+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.721,
+    "min_representative_similarity": 0.721,
+    "articles": [
+      {
+        "title": "Calendrier de l'Avent de La Libre 2026 : plus de 10.000 € de cadeaux à gagner",
+        "source": "La Libre Belgique",
+        "country": "BE",
+        "link": "https://www.lalibre.be/lifestyle/quiz-concours/2026/11/24/concours-participez-au-grand-calendrier-de-lavent-de-la-libre-plus-de-10000-de-cadeaux-a-gagner-WVJVFG6XNVFFLOO2CFOPHOYYOE/",
+        "fetched_at": "2026-12-01T05:20:28.084162+00:00"
+      },
+      {
+        "title": "Milliarden für Weihnachtsgeschenke: Handel zieht erste Bilanz",
+        "source": "Kurier",
+        "country": "AT",
+        "link": "https://kurier.at/wirtschaft/handel-weihnachten-advent-einkaufssamstag-blackfriday/403209541",
+        "fetched_at": "2026-12-01T05:20:29.653192+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.851,
+    "min_representative_similarity": 0.851,
+    "articles": [
+      {
+        "title": "Google stoppt Bau von Rechenzentrum in Belgien",
+        "source": "Der Standard",
+        "country": "AT",
+        "link": "https://www.derstandard.at/story/3000000351567/google-stoppt-bau-von-rechenzentrum-in-belgien?ref=rss",
+        "fetched_at": "2026-12-01T05:20:29.006325+00:00"
+      },
+      {
+        "title": "Google fortsatte bygge av datacenter i Belgien – trots nekat bygglov",
+        "source": "Dagens Nyheter",
+        "country": "SE",
+        "link": "https://www.dn.se/varlden/google-fortsatte-bygge-av-datacenter-i-belgien-trots-nekat-bygglov/",
+        "fetched_at": "2026-12-01T05:20:30.747667+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.812,
+    "min_representative_similarity": 0.812,
+    "articles": [
+      {
+        "title": "Der Assinger sind wir in Zukunft selbst",
+        "source": "Kurier",
+        "country": "AT",
+        "link": "https://kurier.at/kolumnen/alexanders-showtime-millionenshow-assinger/403209608",
+        "fetched_at": "2026-12-01T05:20:29.653192+00:00"
+      },
+      {
+        "title": "– Fremtiden utspiller seg rett foran øynene på oss",
+        "source": "Aftenposten",
+        "country": "NO",
+        "link": "https://www.aftenposten.no/norge/i/M53LGR/fremtiden-utspiller-seg-rett-foran-oeynene-paa-oss?utm_medium=rss",
+        "fetched_at": "2026-12-01T05:20:37.298993+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.879,
+    "min_representative_similarity": 0.879,
+    "articles": [
+      {
+        "title": "Rapport: CIA ljög om övervakning av Kennedymördare",
+        "source": "Dagens Nyheter",
+        "country": "SE",
+        "link": "https://www.dn.se/varlden/rapport-cia-ljog-om-overvakning-av-kennedymordare/",
+        "fetched_at": "2026-12-01T05:20:30.747667+00:00"
+      },
+      {
+        "title": "CIA-d süüdistatakse Kennedy tapmise asjaolude varjamises",
+        "source": "Postimees",
+        "country": "EE",
+        "link": "https://pmo.ee/8593021",
+        "fetched_at": "2026-12-01T05:20:36.422168+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.751,
+    "min_representative_similarity": 0.751,
+    "articles": [
+      {
+        "title": "Akár 38 ezer ukrán gyereket is elhurcolhattak az oroszok 2022 óta, sokan katonai kiképzést kaptak, másokat oroszbaráttá akartak nevelni",
+        "source": "Telex.hu",
+        "country": "HU",
+        "link": "https://telex.hu/kulfold/2026/11/30/oroszorszag-ukrajna-gyerekek",
+        "fetched_at": "2026-12-01T05:20:34.925734+00:00"
+      },
+      {
+        "title": "Up to 38,601 Ukrainian children forcibly moved to Russia and occupied Crimea, Yale researchers say",
+        "source": "The Kyiv Independent",
+        "country": "UA",
+        "link": "https://kyivindependent.com/up-to-38-601-ukrainian-children-forcibly-moved-to-russia-and-occupied-crimea-yale-researchers-say/",
+        "fetched_at": "2026-12-01T05:20:38.617795+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.798,
+    "min_representative_similarity": 0.798,
+    "articles": [
+      {
+        "title": "Zelenskõi arutas NATO väejuhi ja EL-iga julgeolekutagatisi",
+        "source": "Postimees",
+        "country": "EE",
+        "link": "https://pmo.ee/8593006",
+        "fetched_at": "2026-12-01T05:20:36.422168+00:00"
+      },
+      {
+        "title": "Zelensky meets NATO commander, EU officials in Kyiv to discuss security guarantees",
+        "source": "The Kyiv Independent",
+        "country": "UA",
+        "link": "https://kyivindependent.com/high-level-eu-and-nato-delegations-arrive-in-kyiv-to-discuss-prosperity-post-war-plans/",
+        "fetched_at": "2026-12-01T05:20:38.617795+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Postimees": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.901,
+    "min_representative_similarity": 0.866,
+    "articles": [
+      {
+        "title": "Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec l’aide de l’IA",
+        "source": "Le Monde",
+        "country": "FR",
+        "link": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
+        "fetched_at": "2026-12-01T05:20:01.738154+00:00"
+      },
+      {
+        "title": "Le gouvernement canadien affirme avoir été victime d’une cyberattaque menée avec l’aide de l’IA",
+        "source": "Le Figaro",
+        "country": "FR",
+        "link": "https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201",
+        "fetched_at": "2026-12-01T05:20:02.405210+00:00"
+      },
+      {
+        "title": "Le Canada ciblé par une cyberattaque menée avec l’aide de l’intelligence artificielle",
+        "source": "Ouest-France",
+        "country": "FR",
+        "link": "https://www.ouest-france.fr/monde/canada/le-canada-cible-par-une-cyberattaque-menee-avec-laide-de-lintelligence-artificielle-163ba7ce-ed43-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "fetched_at": "2026-12-01T05:20:05.597458+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.824,
+    "min_representative_similarity": 0.828,
+    "articles": [
+      {
+        "title": "L’ex-djihadiste Emilie König condamnée à seize ans de réclusion : « Pour assurer son avenir, il faut complètement assumer son passé »",
+        "source": "Le Monde",
+        "country": "FR",
+        "link": "https://www.lemonde.fr/societe/article/2026/11/30/l-ex-djihadiste-emilie-konig-condamnee-a-16-ans-de-reclusion-pour-assurer-son-avenir-il-faut-completement-assumer-son-passe_6816688_3224.html",
+        "fetched_at": "2026-12-01T05:20:01.738154+00:00"
+      },
+      {
+        "title": "Émilie König, l’«égérie de Daech», condamnée à 16 ans de réclusion criminelle",
+        "source": "Le Figaro",
+        "country": "FR",
+        "link": "https://www.lefigaro.fr/faits-divers/emilie-koenig-l-egerie-de-daesh-condamnee-a-16-ans-de-reclusion-criminelle-20261130",
+        "fetched_at": "2026-12-01T05:20:02.405210+00:00"
+      },
+      {
+        "title": "Emilie König condamnée à 16 ans de prison à l’issue d’un procès qui a mis en lumière le sort des femmes, « ventres » de l’Etat islamique",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/justice/20261130.OBS121479/emilie-konig-condamnee-a-16-ans-de-prison-a-l-issue-d-un-proces-qui-a-mis-en-lumiere-le-sort-des-femmes-ventres-de-l-etat-islamique.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.765,
+    "min_representative_similarity": 0.802,
+    "articles": [
+      {
+        "title": "Garlasco, la procura generale chiede la revisione: 'Cinque elementi scagionano Stasi'",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/garlasco-la-procura-generale-chiede-la-revisione-cinque-elementi-scagionano-stasi_3925b9da-766a-4745-8836-0540f8715cd3.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "Garlasco, svolta per Stasi: la procura generale chiede la revisione. “Ci sono 5 prove che lo scagionano”",
+        "source": "La Repubblica",
+        "country": "IT",
+        "link": "https://milano.repubblica.it/cronaca/2026/12/01/news/delitto_garlasco_revisione_processo_pedale_dna_impronta_33-425761904/",
+        "fetched_at": "2026-12-01T05:20:19.252793+00:00"
+      },
+      {
+        "title": "Garlasco, la Procura generale di Milano chiede revisione processo. Stasi può essere innocente",
+        "source": "Il Sole 24 Ore",
+        "country": "IT",
+        "link": "https://www.ilsole24ore.com/art/garlasco-procura-generale-milano-chiede-revisione-processo-stasi-puo-essere-innocente-AJwFG6WC",
+        "fetched_at": "2026-12-01T05:20:21.390704+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "ANSA": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.829,
+    "min_representative_similarity": 0.807,
+    "articles": [
+      {
+        "title": "Affondo della Bce sulla manovra: 'Con la stretta sulle banche rischi per l'economia'",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "Manovra, l’affondo della Bce: “Indebolisce le banche”. Il Mef: in linea con le attese",
+        "source": "La Repubblica",
+        "country": "IT",
+        "link": "https://www.repubblica.it/economia/2026/11/30/news/manovra_critica_bce_banche_contributo-425761916/",
+        "fetched_at": "2026-12-01T05:20:19.252793+00:00"
+      },
+      {
+        "title": "Manovra, la Bce: dalle norme sulle banche rischi per il credito all’economia",
+        "source": "Il Sole 24 Ore",
+        "country": "IT",
+        "link": "https://www.ilsole24ore.com/art/manovra-bce-norme-banche-rischi-il-credito-all-economia-AJGPlYXC",
+        "fetched_at": "2026-12-01T05:20:21.390704+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 3,
+    "avg_similarity": 0.704,
+    "min_representative_similarity": 0.696,
+    "articles": [
+      {
+        "title": "Provenzano: “Tocca a noi arginare i sovranisti. In Italia la destra ha fallito”",
+        "source": "La Repubblica",
+        "country": "IT",
+        "link": "https://www.repubblica.it/politica/2026/12/01/news/peppe_provenzano_sovranisti_italia_destra_intervita-425761899/",
+        "fetched_at": "2026-12-01T05:20:19.252793+00:00"
+      },
+      {
+        "title": "MELONI AL VINITALY La premier: saremo  implacabili contro  chi danneggia  i prodotti italiani",
+        "source": "Corriere della Sera",
+        "country": "IT",
+        "link": "https://www.corriere.it/economia/aziende/24_aprile_15/meloni-implacabili-contro-chi-danneggia-i-prodotti-italiani-e12a1ab8-2368-46c6-ad83-64174ea8exlk.shtml",
+        "fetched_at": "2026-12-01T05:20:20.286332+00:00"
+      },
+      {
+        "title": "Un’Italia più sicura in un’Europa più autonoma",
+        "source": "Il Sole 24 Ore",
+        "country": "IT",
+        "link": "https://www.ilsole24ore.com/art/un-italia-piu-sicura-un-europa-piu-autonoma-AJDtgOXC",
+        "fetched_at": "2026-12-01T05:20:21.390704+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.85,
+    "min_representative_similarity": 0.85,
+    "articles": [
+      {
+        "title": "EN DIRECT, grève du 1ᵉʳ décembre : nouvelle journée de mobilisation dans la fonction publique à l’appel de l’intersyndicale",
+        "source": "Le Monde",
+        "country": "FR",
+        "link": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-nouvelle-journee-de-mobilisation-dans-la-fonction-publique-a-l-appel-de-l-intersyndicale_6816914_3224.html",
+        "fetched_at": "2026-12-01T05:20:01.738154+00:00"
+      },
+      {
+        "title": "Grève du mardi 1ᵉʳ décembre : manifestations, parcours… A quoi faut-il s’attendre ?",
+        "source": "L'Obs",
+        "country": "FR",
+        "link": "https://www.nouvelobs.com/social/20261130.OBS121475/greve-du-mardi-1-decembre-manifestations-parcours-a-quoi-faut-il-s-attendre.html",
+        "fetched_at": "2026-12-01T05:20:04.335995+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "L'Obs": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.976,
+    "min_representative_similarity": 0.976,
+    "articles": [
+      {
+        "title": "Macron appelle Trump à ne pas «s'ingérer» dans l’élection présidentielle française",
+        "source": "Le Figaro",
+        "country": "FR",
+        "link": "https://www.lefigaro.fr/international/macron-appelle-trump-a-ne-pas-s-ingerer-dans-l-election-presidentielle-francaise-20261201",
+        "fetched_at": "2026-12-01T05:20:02.405210+00:00"
+      },
+      {
+        "title": "Emmanuel Macron appelle Donald Trump à ne pas \"s'ingérer\" dans la présidentielle française",
+        "source": "France 24",
+        "country": "FR",
+        "link": "https://www.france24.com/fr/france/20261130-france-emmanuel-macron-appelle-donald-trump-pas-s-ingerer-presidentielle-francaise",
+        "fetched_at": "2026-12-01T05:20:03.007566+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.756,
+    "min_representative_similarity": 0.756,
+    "articles": [
+      {
+        "title": "El Ruedo, la zona pobre de Moratalaz junto a la M-30 donde sí arrasa el PSOE: “A la derecha no la voto en la vida”",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/espana/madrid/2026-11-30/el-ruedo-el-gueto-de-pobreza-junto-a-la-m-30-donde-si-arrasa-el-psoe-a-la-derecha-no-la-voto-en-la-vida.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "El voto mulsumán, clave en el 'sorpasso' del PSOE en Melilla mientras el PP denuncia un pucherazo: \"Entraron desde Nador con DNI español\"",
+        "source": "El Mundo",
+        "country": "ES",
+        "link": "https://www.elmundo.es/espana/2026/11/30/6b0d52eafdddff77628b4584.html",
+        "fetched_at": "2026-12-01T05:20:07.523493+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "El País": 1
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.784,
+    "min_representative_similarity": 0.784,
+    "articles": [
+      {
+        "title": "La incógnita de una Ayuso sin Sánchez",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/espana/madrid/2026-12-01/y-ahora-que-ayuso.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "La nueva vida de Ayuso sin Sánchez tras 2.660 días de 'guerra': un adiós sin furia, coordinación con Génova y un libro a punto de salir",
+        "source": "El Mundo",
+        "country": "ES",
+        "link": "https://www.elmundo.es/madrid/2026/11/30/6b0dc47ae4d4d881518b4592.html",
+        "fetched_at": "2026-12-01T05:20:07.523493+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.723,
+    "min_representative_similarity": 0.723,
+    "articles": [
+      {
+        "title": "Un muerto y ocho intoxicados en el incendio de una vivienda de Valdemoro",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/espana/madrid/2026-11-30/nueve-intoxicados-uno-de-ellos-grave-en-un-incendio-en-una-casa-en-valdemoro.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Fallece en el hospital el herido grave por un incendio en una vivienda de Valdemoro",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/local/madrid/20261130/11696812/fallece-hospital-herido-grave-incendio-vivienda-valdemoro.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.908,
+    "min_representative_similarity": 0.908,
+    "articles": [
+      {
+        "title": "La Audiencia Nacional condena a 16 años de cárcel a Jordi Pujol Ferrusola por fraude fiscal",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/espana/2026-11-30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Jordi Pujol Ferrusola, condenado a 16 años de cárcel por fraude y contra la hacienda pública",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/politica/20261130/11649751/jordi-pujol-ferrusola-condenado-16-anos-carcel-fraude-hacienda-publica.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.801,
+    "min_representative_similarity": 0.801,
+    "articles": [
+      {
+        "title": "El cómico Manolo Sarria se retira tras la denuncia por acoso sexual de una trabajadora",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/sociedad/2026-11-30/el-comico-manolo-sarria-se-retira-tras-la-denuncia-por-acoso-sexual-de-una-trabajadora.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Manolo Sarria deja Canal Sur y adelanta su jubilación tras la denuncia por presunto acoso sexual",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/television/20261130/11697230/manolo-sarria-deja-canal-sur-adelanta-jubilacion-denuncia-presunto-acoso-sexual.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.729,
+    "min_representative_similarity": 0.729,
+    "articles": [
+      {
+        "title": "Una ficción veraz y convincente",
+        "source": "El País",
+        "country": "ES",
+        "link": "https://elpais.com/cultura/2026-12-01/una-ficcion-veraz-y-convincente.html",
+        "fetched_at": "2026-12-01T05:20:06.825646+00:00"
+      },
+      {
+        "title": "Los chamanes y la dura realidad",
+        "source": "La Vanguardia",
+        "country": "ES",
+        "link": "https://www.lavanguardia.com/opinion/20261201/11697182/chamanes-dura-realidad.html",
+        "fetched_at": "2026-12-01T05:20:08.240395+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.733,
+    "min_representative_similarity": 0.733,
+    "articles": [
+      {
+        "title": "Greens become official opposition in Australian state for first time",
+        "source": "BBC World",
+        "country": "UK",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro?at_medium=RSS&at_campaign=rss",
+        "fetched_at": "2026-12-01T05:20:09.435237+00:00"
+      },
+      {
+        "title": "Greens set to be Victorian opposition after securing more seats than Labor",
+        "source": "The Guardian",
+        "country": "UK",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+        "fetched_at": "2026-12-01T05:20:10.034187+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.764,
+    "min_representative_similarity": 0.764,
+    "articles": [
+      {
+        "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
+        "source": "Tagesschau",
+        "country": "DE",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
+        "fetched_at": "2026-12-01T05:20:14.681276+00:00"
+      },
+      {
+        "title": "Nvidia Chaos: Worse Than the Dot-Com Crash: What an AI Bust Could Mean for the Economy",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/wall-street-journal/some-economists-worry-an-ai-downturn-could-be-worse-than-the-dot-com-crash-201715399.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.74,
+    "min_representative_similarity": 0.74,
+    "articles": [
+      {
+        "title": "Rüstung: US-Kampfjets kommen auch vom Niederrhein",
+        "source": "Süddeutsche Zeitung",
+        "country": "DE",
+        "link": "https://www.sueddeutsche.de/wirtschaft/f-35-weeze-rheinmetall-pistorius-papperger-li.3586892",
+        "fetched_at": "2026-12-01T05:20:15.623129+00:00"
+      },
+      {
+        "title": "RHeinmetall und F-35: Deutschlands Beitrag zum amerikanischen Kampfjet",
+        "source": "Frankfurter Allgemeine",
+        "country": "DE",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/rheinmetall-baut-das-herzstueck-der-f-35-in-deutschland-201729564.html",
+        "fetched_at": "2026-12-01T05:20:16.412748+00:00"
+      }
+    ],
+    "dropped_sources": {
+      "Frankfurter Allgemeine": 2
+    }
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.888,
+    "min_representative_similarity": 0.888,
+    "articles": [
+      {
+        "title": "L'addio a De Gennaro, 'la libertà si ottiene con la verità'",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/laddio-a-de-gennaro-la-liberta-si-ottiene-con-la-verita_baf21557-8251-49df-9585-84a4a426a838.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "Funerali De Gennaro, l’omelia: «La libertà si ottiene solo con la verità»",
+        "source": "Il Sole 24 Ore",
+        "country": "IT",
+        "link": "https://www.ilsole24ore.com/art/funerali-de-gennaro-l-omelia-la-liberta-si-ottiene-solo-la-verita-AJImV9WC",
+        "fetched_at": "2026-12-01T05:20:21.390704+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.872,
+    "min_representative_similarity": 0.872,
+    "articles": [
+      {
+        "title": "L'inflazione resta al 5,5% a novembre spinta dall'energia",
+        "source": "ANSA",
+        "country": "IT",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/istat-a-novembre-sale-fiducia-consumatori-cala-per-imprese_019bda31-b785-4afc-8edf-d8ce0cf4a066.html",
+        "fetched_at": "2026-12-01T05:20:18.510996+00:00"
+      },
+      {
+        "title": "L’inflazione a novembre stabile al 5,5%. Rallenta la crescita del gasolio e della benzina",
+        "source": "Il Sole 24 Ore",
+        "country": "IT",
+        "link": "https://www.ilsole24ore.com/art/l-inflazione-novembre-stabile-55percento-AJCCVzWC",
+        "fetched_at": "2026-12-01T05:20:21.390704+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.826,
+    "min_representative_similarity": 0.826,
+    "articles": [
+      {
+        "title": "Kabinet onderzoekt vergoeding voor pensioen-pechvogels: ’Het gaat om een materieel gebaar’",
+        "source": "De Telegraaf",
+        "country": "NL",
+        "link": "https://www.telegraaf.nl/politiek/kabinet-onderzoekt-vergoeding-voor-pensioen-pechvogels-het-gaat-om-een-materieel-gebaar/165343364.html",
+        "fetched_at": "2026-12-01T05:20:22.106618+00:00"
+      },
+      {
+        "title": "Kabinet stuurt aan op eenmalige compensatie voor pensioen-overstappers",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2025/10/26/economieblog-a4910786",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.81,
+    "min_representative_similarity": 0.81,
+    "articles": [
+      {
+        "title": "OM ’bekijkt’ mogelijke strafbare feiten wapenfabrikant Destinus",
+        "source": "De Telegraaf",
+        "country": "NL",
+        "link": "https://www.telegraaf.nl/buitenland/om-bekijkt-mogelijke-strafbare-feiten-wapenfabrikant-destinus/165342368.html",
+        "fetched_at": "2026-12-01T05:20:22.106618+00:00"
+      },
+      {
+        "title": "OM bekijkt of Destinus strafbare feiten heeft gepleegd",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/30/om-bekijkt-of-destinus-strafbare-feiten-heeft-gepleegd-a4942646",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.781,
+    "min_representative_similarity": 0.781,
+    "articles": [
+      {
+        "title": "Woorden ‘gender’ en ‘afkomst’ geschrapt uit examenprogramma geschiedenis: docenten zijn onthutst",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/binnenland/woorden-gender-en-afkomst-geschrapt-uit-examenprogramma-geschiedenis-docenten-zijn-onthutst~b9b3cb0d/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "Docenten en wetenschappers verbijsterd over schrappen van woorden ‘gender’ en ‘afkomst’ uit eindexamenprogramma geschiedenis. ‘Wij vinden dat hier censuur is gepleegd’",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/30/woorden-gender-en-afkomst-geschrapt-uit-eindexamenprogramma-geschiedenis-a4942600",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.773,
+    "min_representative_similarity": 0.773,
+    "articles": [
+      {
+        "title": "Surinaamse Nederlanders dagvaarden Nederlandse staat om AOW-gat: ‘Het is onrechtvaardig’",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/binnenland/surinaamse-nederlanders-dagvaarden-nederlandse-staat-om-aow-gat-het-is-onrechtvaardig~b14da7db/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "Dat Surinaams-Nederlandse ouderen gekort worden op hun AOW, voelt ‘zo onrechtvaardig’ dat ze de staat voor de rechter slepen",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/30/dat-surinaams-nederlandse-ouderen-gekort-worden-op-hun-aow-voelt-zo-onrechtvaardig-dat-ze-de-staat-voor-de-rechter-slepen-a4942460",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  },
+  {
+    "label": "",
+    "terms": [],
+    "size": 2,
+    "avg_similarity": 0.811,
+    "min_representative_similarity": 0.811,
+    "articles": [
+      {
+        "title": "Mysterie hondensterfte Schiedam opgelost: honden aten giftige bloembollen",
+        "source": "de Volkskrant",
+        "country": "NL",
+        "link": "https://www.volkskrant.nl/binnenland/mysterie-hondensterfte-schiedam-opgelost-honden-aten-giftige-bloembollen~b6573b9e/",
+        "fetched_at": "2026-12-01T05:20:22.890378+00:00"
+      },
+      {
+        "title": "De honden in Schiedam stierven door vogelmelk-bloembollen: ‘Maar die bloeien hier elk jaar’",
+        "source": "NRC",
+        "country": "NL",
+        "link": "https://www.nrc.nl/nieuws/2026/11/30/de-honden-in-schiedam-stierven-door-vogelmelk-bloembollen-maar-die-bloeien-hier-elk-jaar-a4942633",
+        "fetched_at": "2026-12-01T05:20:24.072684+00:00"
+      }
+    ]
+  }
+]
