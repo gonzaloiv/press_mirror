@@ -16,6 +16,7 @@ from shared.cluster_selection import (
 from shared.snapshots import headlines_file, latest_headlines_file, snapshot_dir
 from pipeline.clustering.labels import build_cluster_label, extract_common_terms
 from pipeline.clustering.llm_label import (
+    LLM_HARD_MAX_WORDS,
     clean_headline,
     english_headline,
     generate_llm_label_reviewed,
@@ -326,7 +327,9 @@ def _label_cluster(cluster_result, cluster_titles, labeler, summaries=None):
         cluster_result["label"] = llm_label
         cluster_result["label_source"] = "llm"
     else:
-        fallback = english_headline(cluster_titles)
+        fallback = english_headline(
+            cluster_titles, max_words=LLM_HARD_MAX_WORDS
+        )
         if fallback:
             cluster_result["label"] = clean_headline(fallback)
             cluster_result["label_source"] = "headline"

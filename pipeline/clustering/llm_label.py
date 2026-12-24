@@ -10,8 +10,11 @@ import re
 import unicodedata
 
 LLM_MODEL_NAME = "Qwen/Qwen2.5-1.5B-Instruct"
+# Length the model is asked for, and the longest complete label accepted. A
+# longer label is sent back to be shortened; labels are never cut to fit.
 LLM_MAX_WORDS = 9
-LLM_MAX_NEW_TOKENS = 32
+LLM_HARD_MAX_WORDS = 14
+LLM_MAX_NEW_TOKENS = 64
 LLM_CONTEXT_HEADLINES = 8
 LLM_CONTEXT_SUMMARIES = 5
 LLM_SUMMARY_MAX_CHARS = 300
@@ -106,10 +109,15 @@ def _english_marker_count(text: str) -> int:
     return len(_content_words(text) & _ENGLISH_MARKERS)
 
 
-def english_headline(headlines) -> str | None:
-    """Return a context headline with clear English function/content words."""
+def english_headline(headlines, *, max_words: int | None = None) -> str | None:
+    """Return a context headline with clear English function/content words.
+
+    With max_words, longer headlines are skipped rather than cut.
+    """
     for headline in headlines:
         if not (headline and headline.strip()):
+            continue
+        if max_words is not None and len(headline.split()) > max_words:
             continue
         if _has_non_english_markers(headline):
             continue
@@ -191,13 +199,12 @@ _DANGLING_WORDS = frozenset(
     """
     a an the and or but if then than so as of at by for from in into on onto
     to with without over under after before during while about against between
-    through is are was were be been being has have had will would that this
+    through due is are was were be been being has have had will would that this
     these those one two three four five six seven eight nine ten
     """.split()
 )
 
-# Attributive modifiers that cannot end a headline; truncation should drop
-# them rather than show "…after alleged".
+# Attributive modifiers that cannot end a headline ("…after alleged").
 _PRENOMINAL_MODIFIERS = frozenset(
     "alleged suspected unnamed unidentified former".split()
 )
@@ -250,14 +257,30 @@ def _content_words(text: str) -> set[str]:
     }
 
 
+def _stem(word: str) -> str:
+    """Reduce an English word so its plain variants match (doctors, doctor's)."""
+    word = word.removesuffix("'s")
+    for suffix in ("ing", "ed", "es", "al", "s", "e"):
+        if word.endswith(suffix) and len(word) - len(suffix) >= 4:
+            return word[: -len(suffix)]
+    return word
+
+
 def _has_context_support(label: str, terms: list[str], headlines) -> bool:
     label_words = _content_words(label)
     source_words = _content_words(" ".join([*terms, *headlines]))
-    supported_words = label_words.intersection(source_words)
+    supported_words = label_words & source_words
     if len(label_words) <= 2:
         return bool(supported_words)
-    return len(supported_words) >= 2 and (
+    if len(supported_words) >= 2 and (
         len(supported_words) / len(label_words) >= 0.4
+    ):
+        return True
+    # Matching stems is more lenient, so it needs a strictly higher share.
+    label_stems = {_stem(word) for word in label_words}
+    supported_stems = label_stems & {_stem(word) for word in source_words}
+    return len(supported_stems) >= 2 and (
+        len(supported_stems) / len(label_stems) > 0.4
     )
 
 
@@ -269,37 +292,11 @@ def _has_subjective_wording(label: str) -> bool:
     return bool(_content_words(label).intersection(_SUBJECTIVE_MARKERS))
 
 
-def _is_dangling(token: str) -> bool:
-    bare = token.strip(".,;:!?…\"'").casefold()
-    return (
-        not bare
-        or len(bare) <= 1
-        or bare in _DANGLING_WORDS
-        or bare in _PRENOMINAL_MODIFIERS
-        or bare.isdigit()
-        or token.endswith(("'s", "’s"))
-    )
-
-
-def _drop_dangling_tail(words: list[str]) -> list[str]:
-    while len(words) > 1 and _is_dangling(words[-1]):
-        words.pop()
-    return words
-
-
-def clean_headline(text: str, *, max_words: int = LLM_MAX_WORDS) -> str:
-    """Clean and cap a raw headline for use as a fallback label.
-
-    The headline fallback bypasses the LLM review, so cap it and drop a
-    dangling tail here to avoid shipping an overlong or cropped title.
-    """
+def clean_headline(text: str) -> str:
+    """Strip quotes and closing punctuation and normalize known names."""
     cleaned = text.strip().strip("\"'").strip()
     cleaned = cleaned.rstrip(".,;:!?…").strip()
-    cleaned = _canonicalize_names(cleaned)
-    words = cleaned.split()
-    if len(words) > max_words:
-        words = _drop_dangling_tail(words[:max_words])
-    return " ".join(words).rstrip(".,;:!?…").strip()
+    return _canonicalize_names(cleaned)
 
 
 def _review_reason(label: str, terms: list[str], headlines) -> str | None:
@@ -316,29 +313,21 @@ def _review_reason(label: str, terms: list[str], headlines) -> str | None:
 
 def _clean_with_review(
     text: str,
-    max_words: int,
     terms: list[str],
     headlines,
 ) -> tuple[str | None, str]:
     first_line = next(
         (line for line in text.strip().splitlines() if line.strip()), ""
     )
-    cleaned = first_line.strip().strip("\"'").strip()
-    cleaned = cleaned.rstrip(".,;:!?…").strip()
-    cleaned = _canonicalize_names(cleaned)
-    words = cleaned.split()
-    if not words:
-        return None, "empty_output"
-    was_truncated = len(words) > max_words
-    if was_truncated:
-        words = _drop_dangling_tail(words[:max_words])
-    result = " ".join(words).rstrip(".,;:!?…").strip()
+    result = clean_headline(first_line)
     if not result:
         return None, "empty_output"
+    if len(result.split()) > LLM_HARD_MAX_WORDS:
+        return None, "too_long"
     reason = _review_reason(result, terms, headlines)
     if reason is not None:
         return None, reason
-    return result, "accepted_after_truncation" if was_truncated else "accepted"
+    return result, "accepted"
 
 
 _generator = None
@@ -416,6 +405,7 @@ _RECOVERABLE_REASONS = frozenset(
         "insufficient_context_support",
         "incomplete_ending",
         "subjective_wording",
+        "too_long",
     }
 )
 
@@ -434,14 +424,19 @@ def _run_chat(model, messages, use_config: bool) -> str:
     return output[0]["generated_text"]
 
 
-def _generate_once(
-    model, terms, headlines, max_words, english_hint, use_config, summaries=()
-):
-    return _run_chat(
-        model,
-        _messages(terms, headlines, max_words, english_hint, summaries),
-        use_config,
-    )
+def _shorten_messages(messages, generated: str, max_words: int):
+    """Continue the labelling chat, asking for a shorter complete headline."""
+    return messages + [
+        {"role": "assistant", "content": generated.strip()},
+        {
+            "role": "user",
+            "content": (
+                f"That is too long. Rewrite it in at most {max_words} words as "
+                "one complete English headline. Drop secondary details, keep "
+                "the meaning unchanged, and output only the headline."
+            ),
+        },
+    ]
 
 
 def generate_llm_label_reviewed(
@@ -460,21 +455,23 @@ def generate_llm_label_reviewed(
 
     reason = "generation_failed"
     for attempt in range(2):
+        messages = _messages(
+            terms, headlines, max_words, attempt > 0, summaries
+        )
         try:
-            generated = _generate_once(
-                model,
-                terms,
-                headlines,
-                max_words,
-                english_hint=attempt > 0,
-                use_config=generator is None,
-                summaries=summaries,
-            )
+            generated = _run_chat(model, messages, generator is None)
+            label, reason = _clean_with_review(generated, terms, headlines)
+            if reason == "too_long":
+                generated = _run_chat(
+                    model,
+                    _shorten_messages(messages, generated, max_words),
+                    generator is None,
+                )
+                label, reason = _clean_with_review(generated, terms, headlines)
+                if label is not None:
+                    reason = "accepted_after_shortening"
         except Exception:
             return None, "generation_failed"
-        label, reason = _clean_with_review(
-            generated, max_words, terms, headlines
-        )
         if label is not None or reason not in _RECOVERABLE_REASONS:
             return label, reason
     return None, reason

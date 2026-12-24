@@ -15,7 +15,7 @@ class _FakeTokenizer:
     def __init__(self):
         self.messages = None
 
-    def apply_chat_template(self, messages, tokenize=False, add_generation_prompt=True):
+    def apply_chat_template(self, messages, **kwargs):
         self.messages = messages
         return "PROMPT"
 
@@ -45,6 +45,23 @@ class _HintAwareGenerator(_FakeGenerator):
         return [{"generated_text": self.second if hinted else self.generated}]
 
 
+class _SequenceGenerator(_FakeGenerator):
+    """Return each output in turn."""
+
+    def __init__(self, *outputs):
+        super().__init__()
+        self.outputs = list(outputs)
+
+    def __call__(self, prompt, **kwargs):
+        return [{"generated_text": self.outputs.pop(0)}]
+
+
+_OVERLONG = (
+    "France brings its presidential election forward by one week so that the "
+    "vote avoids the May Day holiday"
+)
+
+
 class GenerateLlmLabelTests(unittest.TestCase):
     def test_returns_cleaned_headline(self):
         generator = _FakeGenerator('"Moscow drone attack"\ntrailing noise')
@@ -57,18 +74,74 @@ class GenerateLlmLabelTests(unittest.TestCase):
 
         self.assertEqual(label, "Moscow drone attack")
 
-    def test_caps_the_word_count(self):
-        generator = _FakeGenerator(
-            "alpha beta gamma delta epsilon zeta eta theta iota"
+    def test_keeps_a_complete_label_over_the_target_length(self):
+        headline = (
+            "SpaceX limits Starlink internet in Ukraine due to drone use by army"
         )
+        generator = _FakeGenerator(headline)
 
-        label = generate_llm_label(
-            ["alpha", "beta", "gamma", "delta"],
-            max_words=7,
+        label, reason = generate_llm_label_reviewed(
+            ["SpaceX", "Starlink", "drone"],
+            ["SpaceX limits Starlink in Ukraine over army drone use"],
             generator=generator,
         )
 
-        self.assertEqual(label, "alpha beta gamma delta epsilon zeta eta")
+        self.assertEqual(label, headline)
+        self.assertEqual(reason, "accepted")
+
+    def test_asks_the_model_to_shorten_an_overlong_label(self):
+        generator = _SequenceGenerator(
+            _OVERLONG, "France brings presidential election forward a week"
+        )
+
+        label, reason = generate_llm_label_reviewed(
+            ["France", "election", "week"], generator=generator
+        )
+
+        self.assertEqual(
+            label, "France brings presidential election forward a week"
+        )
+        self.assertEqual(reason, "accepted_after_shortening")
+        self.assertEqual(
+            generator.tokenizer.messages[-2],
+            {"role": "assistant", "content": _OVERLONG},
+        )
+
+    def test_rejects_rather_than_cuts_a_label_that_stays_too_long(self):
+        generator = _FakeGenerator(_OVERLONG)
+
+        label, reason = generate_llm_label_reviewed(
+            ["France", "election", "week"], generator=generator
+        )
+
+        self.assertIsNone(label)
+        self.assertEqual(reason, "too_long")
+
+    def test_support_check_matches_word_forms(self):
+        generator = _FakeGenerator(
+            "Argentina's doctors sentenced to lengthy prison terms for "
+            "causing Maradona's death"
+        )
+
+        _, reason = generate_llm_label_reviewed(
+            ["Diego", "sentences", "Maradona", "doctor", "Argentina"],
+            ["Langjährige Haftstrafen im Maradona-Prozess"],
+            generator=generator,
+        )
+
+        self.assertEqual(reason, "accepted")
+
+    def test_rejects_a_label_ending_in_due(self):
+        generator = _FakeGenerator(
+            "French presidential elections postponed by a week due"
+        )
+
+        label, reason = generate_llm_label_reviewed(
+            ["French", "elections", "week"], generator=generator
+        )
+
+        self.assertIsNone(label)
+        self.assertEqual(reason, "incomplete_ending")
 
     def test_default_cap_keeps_a_complete_phrase(self):
         generator = _FakeGenerator(
@@ -80,44 +153,6 @@ class GenerateLlmLabelTests(unittest.TestCase):
         self.assertEqual(
             label, "Trump to talk to Putin about Russian plague"
         )
-
-    def test_truncation_drops_a_dangling_tail(self):
-        generator = _FakeGenerator(
-            "Bulgaria Drone Attacks: Two Ships Hit, One Sunk"
-        )
-
-        label = generate_llm_label(
-            ["Bulgaria", "drones", "Ships", "Hit"],
-            max_words=7,
-            generator=generator,
-        )
-
-        self.assertEqual(label, "Bulgaria Drone Attacks: Two Ships Hit")
-
-    def test_truncation_drops_a_possessive_tail(self):
-        generator = _FakeGenerator(
-            "Quebec election adds new test to Canada's unity"
-        )
-
-        label = generate_llm_label(
-            ["Quebec", "election"], max_words=7, generator=generator
-        )
-
-        self.assertEqual(label, "Quebec election adds new test")
-
-    def test_truncation_drops_a_preposition_and_modifier_tail(self):
-        generator = _FakeGenerator(
-            "Actor Selma Blair arrested in New York after alleged attack"
-        )
-        headlines = ["Actor Selma Blair arrested in New York after alleged attack"]
-
-        label = generate_llm_label(
-            ["Selma", "arrested", "actor", "New York"],
-            headlines,
-            generator=generator,
-        )
-
-        self.assertEqual(label, "Actor Selma Blair arrested in New York")
 
     def test_canonicalizes_transliterated_names(self):
         generator = _FakeGenerator(
@@ -132,13 +167,13 @@ class GenerateLlmLabelTests(unittest.TestCase):
 
         self.assertEqual(label, "Putin wants more deal with Trump than Zelenskyy")
 
-    def test_clean_headline_caps_and_trims_a_dangling_tail(self):
-        self.assertEqual(
-            clean_headline(
-                "A very long fallback headline that keeps going and going"
-            ),
-            "A very long fallback headline that keeps going",
-        )
+    def test_english_headline_skips_overlong_headlines(self):
+        short = "Nine people dead after mass shooting"
+        long = "Officials say nine people were killed and more hurt after attack"
+
+        self.assertEqual(english_headline([long, short]), long)
+        self.assertEqual(english_headline([long, short], max_words=8), short)
+        self.assertIsNone(english_headline([long], max_words=8))
 
     def test_clean_headline_canonicalizes_names(self):
         self.assertEqual(
