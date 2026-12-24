@@ -15,7 +15,7 @@ longer need to open a card.
 - The original headlines are the interesting part, and today they are one click
   away.
 - The homepage is images only, so search engines and screen readers get no story
-  text (see [feature-proposals.md](../../feature-proposals.md)).
+  text.
 
 ## Story section
 

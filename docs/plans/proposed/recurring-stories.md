@@ -5,8 +5,7 @@ Status: proposed, 2026-12-24
 ## Goal
 
 Show which stories keep coming back and how they develop, under short names such
-as "SpaceX · Starship". This builds on idea 1, "Story timelines", in
-[feature-proposals.md](../../feature-proposals.md).
+as "SpaceX · Starship".
 
 ## What the last 30 days show
 
@@ -72,7 +71,7 @@ generated sentence.
 
 - A wrong link claims that two events are the same story. Prefer missing a link.
 - A failed feed can look like fading interest. Coverage counts per day should
-  wait for idea 2, "Coverage integrity", in the feature proposals.
+  wait for [coverage integrity](coverage-integrity.md).
 - Keywords are translated by the local model and are sometimes wrong, which would
   show in the names.
 

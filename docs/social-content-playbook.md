@@ -149,4 +149,4 @@ Start with the two formats that fit today's data best:
 
 Together they form a repeatable daily pair and express the product better
 than the map alone. Add the weekly coverage-gap series once the
-ingestion-health work in `docs/feature-proposals.md` is in place.
+ingestion-health work in `docs/plans/proposed/coverage-integrity.md` is in place.

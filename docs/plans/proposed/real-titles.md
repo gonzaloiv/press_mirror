@@ -29,7 +29,7 @@ similar to all the others in the story, which the pipeline already calculates.
 
 On the 149 stories of the last 30 days:
 
-- 92 stories (62%) have a headline from an English-language outlet. Those
+- 95 stories (64%) have a headline from an English-language outlet. Those
   outlets, mostly British, will lead about 6 in 10 stories.
 - The closest headline in any language was in English in only 5 stories.
 - 12 of those closest headlines had more than 16 words, and 6 were live blogs or
@@ -46,7 +46,7 @@ On the 149 stories of the last 30 days:
 
 ## Tasks
 
-- [ ] Add the language of each feed to `config/sources.json`.
+- [x] Know the language of each feed: `lang` is already in `config/sources.json`.
 - [ ] Save the chosen headline in `clusters.json` with its outlet, country,
       language and link.
 - [ ] Decide which stories to show without the title check. Today, a story whose
